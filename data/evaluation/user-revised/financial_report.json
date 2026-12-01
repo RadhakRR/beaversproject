@@ -1,0 +1,297 @@
+{
+  "initial": {
+    "as_of": "2025-01-01T23:59:59.999999",
+    "currency": "SIMULATED_DOLLAR",
+    "cash_balance": "45059.70",
+    "encumbered_cash": "0.00",
+    "spendable_cash": "45059.70",
+    "inventory_value": "4940.30",
+    "total_assets": "50000.00",
+    "ledger_version": 19,
+    "completed_orders": 0,
+    "partial_orders": 0
+  },
+  "final": {
+    "as_of": "2025-04-20T23:59:59.999999",
+    "currency": "SIMULATED_DOLLAR",
+    "cash_balance": "45147.80",
+    "encumbered_cash": "0.00",
+    "spendable_cash": "45147.80",
+    "inventory_value": "4873.70",
+    "total_assets": "50021.50",
+    "ledger_version": 29,
+    "completed_orders": 5,
+    "partial_orders": 0
+  },
+  "reconciliation": {
+    "checks": {
+      "cash_reconciles": true,
+      "integrity_ok": true,
+      "nonnegative_cash": true,
+      "nonnegative_stock": true,
+      "stock_reconciles": true,
+      "new_transactions_attributed_once": true,
+      "completed_orders_verified": true,
+      "order_cash_evidence_verified": true,
+      "transaction_dates_monotonic": true,
+      "source_unchanged": true,
+      "starter_sources_unchanged": true,
+      "twenty_unique_results": true,
+      "no_unsettled_accepted_orders": true
+    },
+    "new_transactions": [
+      {
+        "transaction_id": 20,
+        "item_name": "A4 paper",
+        "transaction_type": "sales",
+        "quantity": 100.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-01T23:59:59.999999"
+      },
+      {
+        "transaction_id": 21,
+        "item_name": "Cardstock",
+        "transaction_type": "sales",
+        "quantity": 200.0,
+        "amount": "37.50",
+        "effective_at": "2025-04-01T23:59:59.999999"
+      },
+      {
+        "transaction_id": 22,
+        "item_name": "Colored paper",
+        "transaction_type": "sales",
+        "quantity": 50.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-02T23:59:59.999999"
+      },
+      {
+        "transaction_id": 23,
+        "item_name": "Glossy paper",
+        "transaction_type": "sales",
+        "quantity": 50.0,
+        "amount": "12.50",
+        "effective_at": "2025-04-02T23:59:59.999999"
+      },
+      {
+        "transaction_id": 24,
+        "item_name": "Photo paper",
+        "transaction_type": "sales",
+        "quantity": 20.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-03T23:59:59.999999"
+      },
+      {
+        "transaction_id": 25,
+        "item_name": "Kraft paper",
+        "transaction_type": "sales",
+        "quantity": 30.0,
+        "amount": "3.75",
+        "effective_at": "2025-04-03T23:59:59.999999"
+      },
+      {
+        "transaction_id": 26,
+        "item_name": "Recycled paper",
+        "transaction_type": "stock_orders",
+        "quantity": 100.0,
+        "amount": "8.00",
+        "effective_at": "2025-04-06T23:59:59.999999"
+      },
+      {
+        "transaction_id": 27,
+        "item_name": "Recycled paper",
+        "transaction_type": "sales",
+        "quantity": 100.0,
+        "amount": "10.00",
+        "effective_at": "2025-04-06T23:59:59.999999"
+      },
+      {
+        "transaction_id": 28,
+        "item_name": "A4 paper",
+        "transaction_type": "stock_orders",
+        "quantity": 228.0,
+        "amount": "11.40",
+        "effective_at": "2025-04-08T23:59:59.999999"
+      },
+      {
+        "transaction_id": 29,
+        "item_name": "A4 paper",
+        "transaction_type": "sales",
+        "quantity": 400.0,
+        "amount": "25.00",
+        "effective_at": "2025-04-08T23:59:59.999999"
+      }
+    ],
+    "new_sales_revenue": "107.50",
+    "new_purchase_cost": "19.40",
+    "initial_cash": "45059.70",
+    "final_cash": "45147.80",
+    "stock_reconciliation": [
+      {
+        "item_name": "100 lb cover stock",
+        "before": 636,
+        "received": 0,
+        "sold": 0,
+        "after": 636,
+        "reconciles": true
+      },
+      {
+        "item_name": "80 lb text paper",
+        "before": 249,
+        "received": 0,
+        "sold": 0,
+        "after": 249,
+        "reconciles": true
+      },
+      {
+        "item_name": "A4 paper",
+        "before": 272,
+        "received": 228.0,
+        "sold": 500.0,
+        "after": 0,
+        "reconciles": true
+      },
+      {
+        "item_name": "Banner paper",
+        "before": 793,
+        "received": 0,
+        "sold": 0,
+        "after": 793,
+        "reconciles": true
+      },
+      {
+        "item_name": "Butcher paper",
+        "before": 365,
+        "received": 0,
+        "sold": 0,
+        "after": 365,
+        "reconciles": true
+      },
+      {
+        "item_name": "Cardstock",
+        "before": 595,
+        "received": 0,
+        "sold": 200.0,
+        "after": 395,
+        "reconciles": true
+      },
+      {
+        "item_name": "Colored paper",
+        "before": 788,
+        "received": 0,
+        "sold": 50.0,
+        "after": 738,
+        "reconciles": true
+      },
+      {
+        "item_name": "Crepe paper",
+        "before": 234,
+        "received": 0,
+        "sold": 0,
+        "after": 234,
+        "reconciles": true
+      },
+      {
+        "item_name": "Glossy paper",
+        "before": 587,
+        "received": 0,
+        "sold": 50.0,
+        "after": 537,
+        "reconciles": true
+      },
+      {
+        "item_name": "Invitation cards",
+        "before": 526,
+        "received": 0,
+        "sold": 0,
+        "after": 526,
+        "reconciles": true
+      },
+      {
+        "item_name": "Kraft paper",
+        "before": 493,
+        "received": 0,
+        "sold": 30.0,
+        "after": 463,
+        "reconciles": true
+      },
+      {
+        "item_name": "Large poster paper (24x36 inches)",
+        "before": 699,
+        "received": 0,
+        "sold": 0,
+        "after": 699,
+        "reconciles": true
+      },
+      {
+        "item_name": "Paper plates",
+        "before": 748,
+        "received": 0,
+        "sold": 0,
+        "after": 748,
+        "reconciles": true
+      },
+      {
+        "item_name": "Patterned paper",
+        "before": 548,
+        "received": 0,
+        "sold": 0,
+        "after": 548,
+        "reconciles": true
+      },
+      {
+        "item_name": "Photo paper",
+        "before": 423,
+        "received": 0,
+        "sold": 20.0,
+        "after": 403,
+        "reconciles": true
+      },
+      {
+        "item_name": "Presentation folders",
+        "before": 389,
+        "received": 0,
+        "sold": 0,
+        "after": 389,
+        "reconciles": true
+      },
+      {
+        "item_name": "Recycled paper",
+        "before": 0,
+        "received": 100.0,
+        "sold": 100.0,
+        "after": 0,
+        "reconciles": true
+      },
+      {
+        "item_name": "Rolls of banner paper (36-inch width)",
+        "before": 546,
+        "received": 0,
+        "sold": 0,
+        "after": 546,
+        "reconciles": true
+      },
+      {
+        "item_name": "Table covers",
+        "before": 736,
+        "received": 0,
+        "sold": 0,
+        "after": 736,
+        "reconciles": true
+      }
+    ],
+    "verified_completed_request_ids": [
+      "REQ-16",
+      "REQ-17",
+      "REQ-18",
+      "REQ-19",
+      "REQ-20"
+    ],
+    "verified_cash_changing_request_ids": [
+      "REQ-16",
+      "REQ-17",
+      "REQ-18",
+      "REQ-19",
+      "REQ-20"
+    ]
+  }
+}

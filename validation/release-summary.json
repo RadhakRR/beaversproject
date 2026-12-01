@@ -1,0 +1,65 @@
+{
+  "status": "PASSED",
+  "software_tests": 240,
+  "compiled_files": 95,
+  "source_imports_isolated_to_release": true,
+  "dependencies": "Existing tested third-party environment reused; no fresh dependency download was performed.",
+  "database": {
+    "method": "SQLite online backup within a source read transaction",
+    "source": "data/fulfillment/operations.db",
+    "packaged": "data/fulfillment/operations.db",
+    "tables": {
+      "action_receipts": 242,
+      "approvals": 0,
+      "fulfillment_events": 40,
+      "inventory": 18,
+      "order_lines": 2,
+      "orders": 1,
+      "quotations": 18,
+      "quote_requests": 100,
+      "quotes": 100,
+      "requests": 14,
+      "runs": 5,
+      "source_manifest": 1,
+      "transactions": 21
+    },
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "sha256": "b258e73ffb2e2402749be4fd95912b97d353e4478e2453c78f3508132f14f1ee"
+  },
+  "database_reopens_without_reseed": true,
+  "verifiers": "PASSED",
+  "powerpoint": {
+    "opens_in_powerpoint": true,
+    "slides": 14,
+    "embedded_spreadsheets": 4,
+    "exact_csv_cells_verified": true,
+    "macro_free": true
+  },
+  "source_modules": 76,
+  "excluded_legacy_modules": 26,
+  "evaluations": [
+    {
+      "dataset_kind": "OFFICIAL_20",
+      "execution_status": "COMPLETED",
+      "assessment_status": "NOT_MET",
+      "evidence_integrity": "PASSED",
+      "completed_requests": 0,
+      "cash_changing_requests": 0,
+      "error_requests": 0
+    },
+    {
+      "dataset_kind": "SYNTHETIC_TEST_20",
+      "execution_status": "COMPLETED",
+      "assessment_status": "MET",
+      "evidence_integrity": "PASSED",
+      "completed_requests": 5,
+      "cash_changing_requests": 5,
+      "error_requests": 0
+    }
+  ],
+  "limitations": [
+    "Original official dataset does not meet the required three fulfilled and three cash-changing requests.",
+    "Offline execution validated; a live paid model/provider run was not performed."
+  ]
+}

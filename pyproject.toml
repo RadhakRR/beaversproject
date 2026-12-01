@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=75,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beavers-choice-ai"
+version = "0.1.0"
+description = "Local-first agentic AI capstone for Beaver's Choice Paper Company"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # Starlette 0.46 TestClient uses aliases removed/deprecated in newer AnyIO.
+    "anyio>=4.9,<4.10",
+    "fastapi>=0.115.12,<0.116",
+    "pydantic>=2.11.7,<2.12",
+    "pydantic-settings>=2.9.1,<2.10",
+    "uvicorn>=0.34.3,<0.35",
+    "SQLAlchemy>=2.0.41,<2.1",
+    # Direct starter-initializer dependencies, verified at these installed versions.
+    "numpy==2.4.6",
+    "pandas==3.1.1",
+    "python-dotenv>=1.1,<2",
+    "smolagents[openai]==1.22.0",
+    "openai>=1.99,<2",
+    "httpx>=0.28.1,<0.29",
+    "streamlit==1.66.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.5,<8.4", "httpx>=0.28.1,<0.29", "requests==2.34.2"]
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["error"]

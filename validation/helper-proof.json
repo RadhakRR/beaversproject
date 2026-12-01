@@ -1,0 +1,521 @@
+{
+  "step": 4,
+  "status": "PASSED",
+  "mode": "offline_no_model",
+  "paid_calls": false,
+  "scope": "Disposable low-level framework tool/helper validation, not customer fulfillment or official evaluation",
+  "scripted_authorization": "Explicit synthetic manager and sales_operator capability for two fixture ledger lines",
+  "source_sha256": "433f4917483243765c72486e67758dd2da5a8f3e0bc873cbef4933ab56792541",
+  "operations": [
+    {
+      "tool": "inspect_inventory",
+      "result": {
+        "operation": "inspect_inventory",
+        "data": {
+          "as_of": "2025-01-01T23:59:59.999999",
+          "stock": {
+            "100 lb cover stock": 636,
+            "80 lb text paper": 249,
+            "A4 paper": 272,
+            "Banner paper": 793,
+            "Butcher paper": 365,
+            "Cardstock": 595,
+            "Colored paper": 788,
+            "Crepe paper": 234,
+            "Glossy paper": 587,
+            "Invitation cards": 526,
+            "Kraft paper": 493,
+            "Large poster paper (24x36 inches)": 699,
+            "Paper plates": 748,
+            "Patterned paper": 548,
+            "Photo paper": 423,
+            "Presentation folders": 389,
+            "Rolls of banner paper (36-inch width)": 546,
+            "Table covers": 736
+          }
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "inspect_item_stock",
+      "result": {
+        "operation": "inspect_item_stock",
+        "data": {
+          "item_name": "A4 paper",
+          "as_of": "2025-04-01T23:59:59.999999",
+          "current_stock": 272
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "estimate_replenishment",
+      "result": {
+        "operation": "estimate_replenishment",
+        "data": {
+          "input_date": "2025-04-01",
+          "quantity": 100,
+          "available_date": "2025-04-02",
+          "assumption": "Supplied quantity-based estimate; not carrier booking or guaranteed delivery."
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "retrieve_quote_context",
+      "result": {
+        "operation": "retrieve_quote_context",
+        "data": {
+          "context_only": true,
+          "matching": "ALL_TERMS",
+          "quote_count": 2,
+          "historical_customer_text_omitted": true
+        }
+      }
+    },
+    {
+      "tool": "inspect_cash",
+      "result": {
+        "operation": "inspect_cash",
+        "data": {
+          "as_of": "2025-04-01T23:59:59.999999",
+          "currency": "SIMULATED_DOLLAR",
+          "cash_balance": "45059.70"
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "commit_authorized_settlement",
+      "result": {
+        "operation": "commit_authorized_settlement",
+        "data": {
+          "action_id": "HELPER-FIXTURE-1",
+          "transaction_ids": [
+            20,
+            21
+          ],
+          "cash_before": "45059.70",
+          "cash_after": "45059.10",
+          "cash_delta": "-0.60",
+          "request_replayed": false,
+          "scope": "AUTHORIZED_HELPER_BATCH_NOT_CUSTOMER_FULFILLMENT"
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "commit_authorized_settlement",
+      "result": {
+        "operation": "commit_authorized_settlement",
+        "data": {
+          "action_id": "HELPER-FIXTURE-1",
+          "transaction_ids": [
+            20,
+            21
+          ],
+          "cash_before": "45059.70",
+          "cash_after": "45059.10",
+          "cash_delta": "-0.60",
+          "request_replayed": true,
+          "scope": "AUTHORIZED_HELPER_BATCH_NOT_CUSTOMER_FULFILLMENT"
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "reconcile_finances",
+      "result": {
+        "operation": "reconcile_finances",
+        "data": {
+          "as_of": "2025-04-01T23:59:59.999999",
+          "currency": "SIMULATED_DOLLAR",
+          "cash_balance": "45059.10",
+          "inventory_value": "4941.00",
+          "total_assets": "50000.10",
+          "inventory_summary": [
+            {
+              "item_name": "Paper plates",
+              "stock": 748.0,
+              "unit_price": "0.1",
+              "value": "74.80"
+            },
+            {
+              "item_name": "100 lb cover stock",
+              "stock": 636.0,
+              "unit_price": "0.5",
+              "value": "318.00"
+            },
+            {
+              "item_name": "Glossy paper",
+              "stock": 587.0,
+              "unit_price": "0.2",
+              "value": "117.40"
+            },
+            {
+              "item_name": "Rolls of banner paper (36-inch width)",
+              "stock": 546.0,
+              "unit_price": "2.5",
+              "value": "1365.00"
+            },
+            {
+              "item_name": "Photo paper",
+              "stock": 423.0,
+              "unit_price": "0.25",
+              "value": "105.75"
+            },
+            {
+              "item_name": "Cardstock",
+              "stock": 595.0,
+              "unit_price": "0.15",
+              "value": "89.25"
+            },
+            {
+              "item_name": "Colored paper",
+              "stock": 788.0,
+              "unit_price": "0.1",
+              "value": "78.80"
+            },
+            {
+              "item_name": "80 lb text paper",
+              "stock": 249.0,
+              "unit_price": "0.4",
+              "value": "99.60"
+            },
+            {
+              "item_name": "Large poster paper (24x36 inches)",
+              "stock": 699.0,
+              "unit_price": "1.0",
+              "value": "699.00"
+            },
+            {
+              "item_name": "Table covers",
+              "stock": 736.0,
+              "unit_price": "1.5",
+              "value": "1104.00"
+            },
+            {
+              "item_name": "Butcher paper",
+              "stock": 365.0,
+              "unit_price": "0.1",
+              "value": "36.50"
+            },
+            {
+              "item_name": "Kraft paper",
+              "stock": 493.0,
+              "unit_price": "0.1",
+              "value": "49.30"
+            },
+            {
+              "item_name": "Banner paper",
+              "stock": 793.0,
+              "unit_price": "0.3",
+              "value": "237.90"
+            },
+            {
+              "item_name": "Presentation folders",
+              "stock": 389.0,
+              "unit_price": "0.5",
+              "value": "194.50"
+            },
+            {
+              "item_name": "Patterned paper",
+              "stock": 548.0,
+              "unit_price": "0.15",
+              "value": "82.20"
+            },
+            {
+              "item_name": "A4 paper",
+              "stock": 270.0,
+              "unit_price": "0.05",
+              "value": "13.50"
+            },
+            {
+              "item_name": "Invitation cards",
+              "stock": 526.0,
+              "unit_price": "0.5",
+              "value": "263.00"
+            },
+            {
+              "item_name": "Crepe paper",
+              "stock": 234.0,
+              "unit_price": "0.05",
+              "value": "11.70"
+            },
+            {
+              "item_name": "Recycled paper",
+              "stock": 10.0,
+              "unit_price": "0.08",
+              "value": "0.80"
+            }
+          ],
+          "top_selling_products": [
+            {
+              "item_name": null,
+              "total_units": null,
+              "total_revenue": "50000.00"
+            },
+            {
+              "item_name": "A4 paper",
+              "total_units": 2.0,
+              "total_revenue": "0.20"
+            }
+          ],
+          "warnings": [
+            "Initial funding excluded; supplied top-five query may leave fewer than five product rows."
+          ]
+        },
+        "simulation_only": true
+      }
+    },
+    {
+      "tool": "inspect_item_stock",
+      "result": {
+        "operation": "inspect_item_stock",
+        "data": {
+          "item_name": "A4 paper",
+          "as_of": "2025-04-01T23:59:59.999999",
+          "current_stock": 270
+        },
+        "simulation_only": true
+      }
+    }
+  ],
+  "checks": [
+    "ordinary_model_write_blocked",
+    "same_connection_ids_and_duplicate_free_receipt",
+    "actual_fixture_cash_and_stock_reconciled",
+    "new_item_in_financial_valuation",
+    "all_seven_original_helpers_executed"
+  ],
+  "helper_calls": [
+    {
+      "helper": "get_all_inventory",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_supplier_delivery_date",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "search_quote_history",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_cash_balance",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_cash_balance",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "create_transaction",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "create_transaction",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_cash_balance",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_cash_balance",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "generate_financial_report",
+      "success": true,
+      "error_code": null
+    },
+    {
+      "helper": "get_stock_level",
+      "success": true,
+      "error_code": null
+    }
+  ],
+  "tool_calls": [
+    {
+      "sequence": 1,
+      "tool_name": "inspect_inventory",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 8.497899980284274
+    },
+    {
+      "sequence": 2,
+      "tool_name": "inspect_item_stock",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 2.576200000476092
+    },
+    {
+      "sequence": 3,
+      "tool_name": "estimate_replenishment",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 0.8641000022180378
+    },
+    {
+      "sequence": 4,
+      "tool_name": "inspect_item_stock",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 2.636400022311136
+    },
+    {
+      "sequence": 1,
+      "tool_name": "retrieve_quote_context",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 2.130799985025078
+    },
+    {
+      "sequence": 1,
+      "tool_name": "inspect_cash",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 5.9188999875914305
+    },
+    {
+      "sequence": 2,
+      "tool_name": "commit_authorized_settlement",
+      "success": false,
+      "error_code": "HELPER_ACTION_BLOCKED",
+      "duration_ms": 0.015999976312741637
+    },
+    {
+      "sequence": 3,
+      "tool_name": "reconcile_finances",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 29.539400013163686
+    },
+    {
+      "sequence": 1,
+      "tool_name": "commit_authorized_settlement",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 27.091700001619756
+    },
+    {
+      "sequence": 2,
+      "tool_name": "commit_authorized_settlement",
+      "success": true,
+      "error_code": null,
+      "duration_ms": 2.4759000225458294
+    }
+  ]
+}

@@ -1,0 +1,1720 @@
+{
+  "method": "Independent read-only assessments from the same fresh seed; not sequential fulfillment predictions",
+  "business_rows_unchanged": true,
+  "results": [
+    {
+      "source_row": 1,
+      "request_date": "2025-04-01",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "heavy cardstock (white)",
+            "raw_unit": "sheets",
+            "requested_quantity": 100,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "white"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "colored paper (assorted colors)",
+            "raw_unit": "sheets",
+            "requested_quantity": 100,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colored; assorted"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 2,
+      "request_date": "2025-04-03",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "colorful poster paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Poster paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colorful"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Poster paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "streamers",
+            "raw_unit": "roll",
+            "requested_quantity": 300,
+            "catalog_item": "Party streamers",
+            "quantity_in_units": 300,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Party streamers",
+            "stock_as_of": 0,
+            "held_units": 0,
+            "spendable_stock": 0,
+            "shortage": 300,
+            "supplier_eta": "2025-04-07",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 300; supplier estimate 2025-04-07. Separate purchase approval and receipt are required."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "balloons",
+            "raw_unit": "balloons",
+            "requested_quantity": 200,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 3,
+      "request_date": "2025-04-04",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 10000,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": 10000,
+            "resolution": "RESOLVED",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": 272,
+            "held_units": 0,
+            "spendable_stock": 272,
+            "shortage": 9728,
+            "supplier_eta": "2025-04-11",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 9728; supplier estimate 2025-04-11. Separate purchase approval and receipt are required."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A3 paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 5000,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {
+              "size": "A3"
+            },
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "printer paper",
+            "raw_unit": "reams",
+            "requested_quantity": 500,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 4,
+      "request_date": "2025-04-05",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "high-quality, recycled cardstock in various colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "various colors"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A4 size printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 250,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "A4 paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 5,
+      "request_date": "2025-04-05",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "8.5\"x11\" colored paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "8.5\"x11",
+              "color": "colored"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "cardstock in various colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 300,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "various colors"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "decorative washi tape",
+            "raw_unit": "rolls",
+            "requested_quantity": 200,
+            "catalog_item": "Decorative adhesive tape (washi tape)",
+            "quantity_in_units": 200,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Decorative adhesive tape (washi tape)",
+            "stock_as_of": 0,
+            "held_units": 0,
+            "spendable_stock": 0,
+            "shortage": 200,
+            "supplier_eta": "2025-04-09",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 200; supplier estimate 2025-04-09. Separate purchase approval and receipt are required."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 6,
+      "request_date": "2025-04-06",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "colorful construction paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Construction paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colorful"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Construction paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "white printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 300,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {
+              "color": "white"
+            },
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "cardstock in various colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "various colors"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 7,
+      "request_date": "2025-04-07",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "glossy A4 paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "matte A3 paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 1000,
+            "catalog_item": "Matte paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Matte paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "poster boards (24\" x 36\")",
+            "raw_unit": "poster boards",
+            "requested_quantity": 300,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {
+              "size": "24\" x 36"
+            },
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-4",
+            "raw_description": "heavyweight cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {},
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-4",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 8,
+      "request_date": "2025-04-07",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A4 matte paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 1000,
+            "catalog_item": "Matte paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Matte paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "A5 colored paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 2000,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A5",
+              "color": "colored"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-4",
+            "raw_description": "A4 recycled paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 3000,
+            "catalog_item": "Recycled paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-4",
+            "catalog_item": "Recycled paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 9,
+      "request_date": "2025-04-07",
+      "need_by": "2025-04-10",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 white printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4",
+              "color": "white"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A3 glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 100,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "100% recycled kraft paper envelopes",
+            "raw_unit": "packets",
+            "requested_quantity": 50,
+            "catalog_item": "Kraft paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {},
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Kraft paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 10,
+      "request_date": "2025-04-08",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "high-quality glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {},
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "sturdy cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 300,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {},
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 11,
+      "request_date": "2025-04-08",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A3 glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A4 matte paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 300,
+            "catalog_item": "Matte paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Matte paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 12,
+      "request_date": "2025-04-08",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "colorful cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colorful"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "standard printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Standard copy paper",
+            "quantity_in_units": 500,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Standard copy paper",
+            "stock_as_of": 0,
+            "held_units": 0,
+            "spendable_stock": 0,
+            "shortage": 500,
+            "supplier_eta": "2025-04-12",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 500; supplier estimate 2025-04-12. Separate purchase approval and receipt are required."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "paper napkins",
+            "raw_unit": "paper napkins",
+            "requested_quantity": 100,
+            "catalog_item": "Paper napkins",
+            "quantity_in_units": 100,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Paper napkins",
+            "stock_as_of": 0,
+            "held_units": 0,
+            "spendable_stock": 0,
+            "shortage": 100,
+            "supplier_eta": "2025-04-09",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 100; supplier estimate 2025-04-09. Separate purchase approval and receipt are required."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 13,
+      "request_date": "2025-04-08",
+      "need_by": "2025-04-10",
+      "all_lines_resolved": true,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 printing paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": 500,
+            "resolution": "RESOLVED",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": 272,
+            "held_units": 0,
+            "spendable_stock": 272,
+            "shortage": 228,
+            "supplier_eta": "2025-04-12",
+            "outcome": "DECLINED",
+            "reason": "Required delivery deadline cannot be met under the supplied availability estimate."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": 200,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Cardstock",
+            "stock_as_of": 595,
+            "held_units": 0,
+            "spendable_stock": 595,
+            "shortage": 0,
+            "supplier_eta": null,
+            "outcome": "AVAILABLE",
+            "reason": "Available at assessment time; this plan does not reserve stock."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 14,
+      "request_date": "2025-04-09",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 5000,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": 5000,
+            "resolution": "RESOLVED",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": 272,
+            "held_units": 0,
+            "spendable_stock": 272,
+            "shortage": 4728,
+            "supplier_eta": "2025-04-16",
+            "outcome": "DECLINED",
+            "reason": "Required delivery deadline cannot be met under the supplied availability estimate."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "poster paper in various colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 2000,
+            "catalog_item": "Poster paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "various colors"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Poster paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": 500,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Cardstock",
+            "stock_as_of": 595,
+            "held_units": 0,
+            "spendable_stock": 595,
+            "shortage": 0,
+            "supplier_eta": null,
+            "outcome": "AVAILABLE",
+            "reason": "Available at assessment time; this plan does not reserve stock."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 15,
+      "request_date": "2025-04-12",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 white paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 10000,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4",
+              "color": "white"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A3 colored paper (assorted colors)",
+            "raw_unit": "sheets",
+            "requested_quantity": 5000,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3",
+              "color": "colored; assorted"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "cardboard for signage",
+            "raw_unit": "reams",
+            "requested_quantity": 500,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 16,
+      "request_date": "2025-04-13",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": 500,
+            "resolution": "RESOLVED",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": 272,
+            "held_units": 0,
+            "spendable_stock": 272,
+            "shortage": 228,
+            "supplier_eta": "2025-04-17",
+            "outcome": "DECLINED",
+            "reason": "Required delivery deadline cannot be met under the supplied availability estimate."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "colorful construction paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Construction paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colorful"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Construction paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "poster board",
+            "raw_unit": "sheets",
+            "requested_quantity": 100,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 17,
+      "request_date": "2025-04-14",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 white printer paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 1000,
+            "catalog_item": "A4 paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4",
+              "color": "white"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A3 colored paper (assorted colors)",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3",
+              "color": "colored; assorted"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "table napkins (white)",
+            "raw_unit": "table napkins",
+            "requested_quantity": 2000,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {
+              "color": "white"
+            },
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-4",
+            "raw_description": "paper cups (biodegradable)",
+            "raw_unit": "paper cups",
+            "requested_quantity": 1000,
+            "catalog_item": "Paper cups",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "biodegradable"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-4",
+            "catalog_item": "Paper cups",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-5",
+            "raw_description": "paper plates (biodegradable)",
+            "raw_unit": "paper plates",
+            "requested_quantity": 500,
+            "catalog_item": "Paper plates",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "biodegradable"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-5",
+            "catalog_item": "Paper plates",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 18,
+      "request_date": "2025-04-14",
+      "need_by": "2025-04-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "high-quality white cardstock",
+            "raw_unit": "sheets",
+            "requested_quantity": 500,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "white"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "standard printing paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 1000,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "colored paper in assorted colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 200,
+            "catalog_item": "Colored paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "colored; assorted"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Colored paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 19,
+      "request_date": "2025-04-15",
+      "need_by": "2025-04-20",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "A4 glossy paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 2000,
+            "catalog_item": "Glossy paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A4"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Glossy paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "A3 matte paper",
+            "raw_unit": "sheets",
+            "requested_quantity": 1500,
+            "catalog_item": "Matte paper",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "size": "A3"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": "Matte paper",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "cardstock in assorted colors",
+            "raw_unit": "sheets",
+            "requested_quantity": 1000,
+            "catalog_item": "Cardstock",
+            "quantity_in_units": null,
+            "resolution": "NEEDS_CLARIFICATION",
+            "attributes": {
+              "color": "assorted"
+            },
+            "evidence": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": "Cardstock",
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "NEEDS_CLARIFICATION",
+            "reason": "Requested size/color/grade or other qualifiers are not established by the catalog."
+          }
+        }
+      ]
+    },
+    {
+      "source_row": 20,
+      "request_date": "2025-04-17",
+      "need_by": "2025-05-15",
+      "all_lines_resolved": false,
+      "initially_executable": false,
+      "lines": [
+        {
+          "request_line": {
+            "line_id": "LINE-1",
+            "raw_description": "flyers",
+            "raw_unit": "flyers",
+            "requested_quantity": 5000,
+            "catalog_item": "Flyers",
+            "quantity_in_units": 5000,
+            "resolution": "RESOLVED",
+            "attributes": {},
+            "evidence": "Exact catalog identity or reviewed alias; no pack conversion."
+          },
+          "decision": {
+            "line_id": "LINE-1",
+            "catalog_item": "Flyers",
+            "stock_as_of": 0,
+            "held_units": 0,
+            "spendable_stock": 0,
+            "shortage": 5000,
+            "supplier_eta": "2025-04-24",
+            "outcome": "REPLENISHMENT_REQUIRED",
+            "reason": "Shortfall 5000; supplier estimate 2025-04-24. Separate purchase approval and receipt are required."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-2",
+            "raw_description": "posters",
+            "raw_unit": "posters",
+            "requested_quantity": 2000,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-2",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        },
+        {
+          "request_line": {
+            "line_id": "LINE-3",
+            "raw_description": "tickets",
+            "raw_unit": "tickets",
+            "requested_quantity": 10000,
+            "catalog_item": null,
+            "quantity_in_units": null,
+            "resolution": "UNSUPPORTED",
+            "attributes": {},
+            "evidence": "No supported exact catalog product or reviewed alias."
+          },
+          "decision": {
+            "line_id": "LINE-3",
+            "catalog_item": null,
+            "stock_as_of": null,
+            "held_units": 0,
+            "spendable_stock": null,
+            "shortage": null,
+            "supplier_eta": null,
+            "outcome": "DECLINED",
+            "reason": "No supported exact catalog product or reviewed alias."
+          }
+        }
+      ]
+    }
+  ],
+  "rows_without_unresolved_lines": 1,
+  "initially_executable_requests": 0,
+  "policies_unchanged": true
+}

@@ -1,0 +1,19 @@
+BeaversProjectv1.0 — clean five-agent submission
+
+Working originals were retained outside this release. The archive contains a
+consistent copy of the current fulfillment database, current source/tests,
+required starter inputs, design/reflection and reproducible evaluation evidence.
+
+Excluded: virtual environments, secrets/.env, bytecode/caches, egg-info, old review
+scripts/artifacts, backup decks/databases, and unreferenced source modules.
+Only the current operations.db is included; evaluation database files are omitted
+because their JSON/CSV ledger evidence and reproduction commands are supplied.
+
+Two shared components were narrowed in this release copy: the HTTP client has
+only fulfillment operations; the model factory has only the fulfillment live
+adapter. The offline workflow binds its own deterministic model. Dependency-based
+source pruning was validated against the complete retained test suite.
+
+The PowerPoint's four embedded workbooks are macro-free, faithful string-preserving
+copies of original/revised request/result CSVs. Original numerical evaluation
+thresholds remain unmet and are disclosed in README/reflection/slide 8.

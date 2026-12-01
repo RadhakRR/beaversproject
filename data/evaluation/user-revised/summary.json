@@ -1,0 +1,73 @@
+{
+  "run_id": "submission-user-revised-v1-0",
+  "dataset_kind": "SYNTHETIC_TEST_20",
+  "execution_status": "COMPLETED",
+  "assessment_status": "MET",
+  "evidence_integrity": "PASSED",
+  "source_sha256": "9b1f7329940e8482298a0eed9aef768ff032f0803080b738576800a313944135",
+  "source_rows": 20,
+  "result_rows": 20,
+  "completed_requests": 5,
+  "partial_requests": 0,
+  "cash_changing_requests": 5,
+  "legitimately_unfulfilled_requests": 15,
+  "error_requests": 0,
+  "outcome_counts": {
+    "NEEDS_CLARIFICATION": 9,
+    "DECLINED": 6,
+    "COMPLETED_SIMULATED": 5
+  },
+  "criteria": [
+    {
+      "criterion": "synthetic_result_rows",
+      "required": 20,
+      "actual": 20,
+      "met": true
+    },
+    {
+      "criterion": "completed_full_requests",
+      "required": 3,
+      "actual": 5,
+      "met": true
+    },
+    {
+      "criterion": "transaction_supported_cash_changing_requests",
+      "required": 3,
+      "actual": 5,
+      "met": true
+    },
+    {
+      "criterion": "legitimate_unfulfilled_requests",
+      "required": 1,
+      "actual": 15,
+      "met": true
+    }
+  ],
+  "initial_cash": "45059.70",
+  "final_cash": "45147.80",
+  "new_sales_revenue": "107.50",
+  "new_purchase_cost": "19.40",
+  "final_settlement_date": "2025-04-20",
+  "observed_agent_ids": [
+    "communication",
+    "inventory_supply",
+    "orchestrator",
+    "quotation",
+    "sales_finance"
+  ],
+  "observed_helper_names": [
+    "create_transaction",
+    "generate_financial_report",
+    "get_all_inventory",
+    "get_cash_balance",
+    "get_stock_level",
+    "get_supplier_delivery_date",
+    "search_quote_history"
+  ],
+  "decision_policy_version": "EVALUATION-DECISIONS-V1",
+  "execution_mode": "OFFLINE_DETERMINISTIC",
+  "model_identifier": "offline-fulfillment-v1",
+  "paid_calls": false,
+  "live_provider": "UNVERIFIED",
+  "findings": []
+}

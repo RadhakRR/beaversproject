@@ -1,0 +1,629 @@
+{
+  "step": 8,
+  "status": "PASSED",
+  "mode": "offline",
+  "paid_calls": false,
+  "scope": "Synthetic disposable HTTP server/restart proof; no official evaluation",
+  "examples": {
+    "FulfillmentInfo": {
+      "default_workspace": "fulfillment",
+      "execution_mode": "offline",
+      "live_enabled": false,
+      "store_exists": true,
+      "agent_ids": [
+        "orchestrator",
+        "inventory_supply",
+        "quotation",
+        "sales_finance",
+        "communication"
+      ]
+    },
+    "InitializeWorkspace": {
+      "confirmation": true
+    },
+    "WorkspaceInitialized": {
+      "status": "REOPENED"
+    },
+    "PublicOffer": {
+      "stage": {
+        "run_id": "SYNTHETIC-STEP8",
+        "request_id": "REQ-1",
+        "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+        "quote_revision": 1,
+        "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+        "business_date": "2025-04-01",
+        "line_ids": null,
+        "partial_consent": false
+      },
+      "plan_hash": "14d5efe6b4f31fd30301b6a25813a727b1f317f0cac7060b43f23bf9f5e82ac9",
+      "sale_amount": "43.75",
+      "required_approvals": []
+    },
+    "PublicWorkflowResponse": {
+      "action_id": "HTTP-QUOTE",
+      "success": true,
+      "response": {
+        "request_id": "REQ-1",
+        "outcome": "AWAITING_ACCEPTANCE",
+        "message": "SIMULATION ONLY. AWAITING_ACCEPTANCE. A4 paper: 100 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 6.25, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.; Cardstock: 200 sheets, unit price 0.1875, 0.00% discount; published quantity tier, line total 37.50, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.. Total: 43.75 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 100,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "6.25",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-01",
+            "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+            "reason_codes": [
+              "AVAILABLE_AT_ASSESSMENT"
+            ]
+          },
+          {
+            "line_id": "LINE-2",
+            "description": "Cardstock",
+            "catalog_item": "Cardstock",
+            "quantity": 200,
+            "unit": "sheets",
+            "unit_price": "0.1875",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "37.50",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-01",
+            "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+            "reason_codes": [
+              "AVAILABLE_AT_ASSESSMENT"
+            ]
+          }
+        ],
+        "total": "43.75",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "offer": {
+        "stage": {
+          "run_id": "SYNTHETIC-STEP8",
+          "request_id": "REQ-1",
+          "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+          "quote_revision": 1,
+          "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+          "business_date": "2025-04-01",
+          "line_ids": null,
+          "partial_consent": false
+        },
+        "plan_hash": "14d5efe6b4f31fd30301b6a25813a727b1f317f0cac7060b43f23bf9f5e82ac9",
+        "sale_amount": "43.75",
+        "required_approvals": []
+      },
+      "order_id": null,
+      "order_version": null,
+      "request_replayed": false,
+      "recovery_required": false,
+      "error_code": null
+    },
+    "RequestSummary": {
+      "request_id": "REQ-1",
+      "source_row": 1,
+      "request_date": "2025-04-01",
+      "outcome": "COMPLETED_SIMULATED"
+    },
+    "FulfillmentRunView": {
+      "run_id": "SYNTHETIC-STEP8",
+      "business_date": "2025-04-01",
+      "requests": [
+        {
+          "request_id": "REQ-1",
+          "source_row": 1,
+          "request_date": "2025-04-01",
+          "outcome": "COMPLETED_SIMULATED"
+        }
+      ]
+    },
+    "PublicRequestView": {
+      "request": {
+        "run_id": "SYNTHETIC-STEP8",
+        "request_id": "REQ-1",
+        "source_row": 1,
+        "source_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+        "text": "Please quote 100 sheets of A4 paper and 200 sheets of Cardstock by April 15, 2025.",
+        "request_date": "2025-04-01",
+        "need_by": null,
+        "fulfillment_policy": "ALL_OR_NOTHING",
+        "requested_discount_rate": null
+      },
+      "response": {
+        "request_id": "REQ-1",
+        "outcome": "COMPLETED_SIMULATED",
+        "message": "SIMULATION ONLY. COMPLETED_SIMULATED. A4 paper: 100 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 6.25, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.; Cardstock: 200 sheets, unit price 0.1875, 0.00% discount; published quantity tier, line total 37.50, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.. Accepted total: 43.75 simulated dollars. Requested deadline: 2025-04-15. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 100,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "6.25",
+            "outcome": "COMPLETED_SIMULATED",
+            "availability": "2025-04-01",
+            "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+            "reason_codes": [
+              "SIMULATED_SETTLEMENT_COMPLETE"
+            ]
+          },
+          {
+            "line_id": "LINE-2",
+            "description": "Cardstock",
+            "catalog_item": "Cardstock",
+            "quantity": 200,
+            "unit": "sheets",
+            "unit_price": "0.1875",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "37.50",
+            "outcome": "COMPLETED_SIMULATED",
+            "availability": "2025-04-01",
+            "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+            "reason_codes": [
+              "SIMULATED_SETTLEMENT_COMPLETE"
+            ]
+          }
+        ],
+        "total": "43.75",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "offer": null,
+      "order_id": "ORD-cd93cd248a11484c87b9d055f8728a76",
+      "order_version": 2,
+      "latest_quote_revision": 1,
+      "quote_reference": {
+        "run_id": "SYNTHETIC-STEP8",
+        "request_id": "REQ-1",
+        "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+        "quote_revision": 1,
+        "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+        "business_date": "2025-04-01",
+        "line_ids": null,
+        "partial_consent": false
+      }
+    },
+    "OperatorRequestView": {
+      "public": {
+        "request": {
+          "run_id": "SYNTHETIC-STEP8",
+          "request_id": "REQ-1",
+          "source_row": 1,
+          "source_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+          "text": "Please quote 100 sheets of A4 paper and 200 sheets of Cardstock by April 15, 2025.",
+          "request_date": "2025-04-01",
+          "need_by": null,
+          "fulfillment_policy": "ALL_OR_NOTHING",
+          "requested_discount_rate": null
+        },
+        "response": {
+          "request_id": "REQ-1",
+          "outcome": "AWAITING_ACCEPTANCE",
+          "message": "SIMULATION ONLY. AWAITING_ACCEPTANCE. A4 paper: 100 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 6.25, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.; Cardstock: 200 sheets, unit price 0.1875, 0.00% discount; published quantity tier, line total 37.50, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.. Total: 43.75 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+          "public_lines": [
+            {
+              "line_id": "LINE-1",
+              "description": "A4 paper",
+              "catalog_item": "A4 paper",
+              "quantity": 100,
+              "unit": "sheets",
+              "unit_price": "0.0625",
+              "discount_reason": "0.00% discount; published quantity tier",
+              "line_total": "6.25",
+              "outcome": "QUOTABLE",
+              "availability": "2025-04-01",
+              "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+              "reason_codes": [
+                "AVAILABLE_AT_ASSESSMENT"
+              ]
+            },
+            {
+              "line_id": "LINE-2",
+              "description": "Cardstock",
+              "catalog_item": "Cardstock",
+              "quantity": 200,
+              "unit": "sheets",
+              "unit_price": "0.1875",
+              "discount_reason": "0.00% discount; published quantity tier",
+              "line_total": "37.50",
+              "outcome": "QUOTABLE",
+              "availability": "2025-04-01",
+              "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+              "reason_codes": [
+                "AVAILABLE_AT_ASSESSMENT"
+              ]
+            }
+          ],
+          "total": "43.75",
+          "currency": "SIMULATED_DOLLAR",
+          "reasons": [],
+          "simulation_only": true
+        },
+        "offer": {
+          "stage": {
+            "run_id": "SYNTHETIC-STEP8",
+            "request_id": "REQ-1",
+            "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+            "quote_revision": 1,
+            "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+            "business_date": "2025-04-01",
+            "line_ids": null,
+            "partial_consent": false
+          },
+          "plan_hash": "14d5efe6b4f31fd30301b6a25813a727b1f317f0cac7060b43f23bf9f5e82ac9",
+          "sale_amount": "43.75",
+          "required_approvals": []
+        },
+        "order_id": null,
+        "order_version": null,
+        "latest_quote_revision": 1,
+        "quote_reference": {
+          "run_id": "SYNTHETIC-STEP8",
+          "request_id": "REQ-1",
+          "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+          "quote_revision": 1,
+          "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+          "business_date": "2025-04-01",
+          "line_ids": null,
+          "partial_consent": false
+        }
+      },
+      "plan": {
+        "run_id": "SYNTHETIC-STEP8",
+        "request_id": "REQ-1",
+        "quote_id": "QUO-59137089e2e64f3eb0e6681c3dbf6b3f",
+        "quote_revision": 1,
+        "quote_hash": "1018b951450d3dd316797a97aaadaf9d0b6325d0b32749f938c21f77a8d6a12f",
+        "plan_hash": "14d5efe6b4f31fd30301b6a25813a727b1f317f0cac7060b43f23bf9f5e82ac9",
+        "evidence_hash": "5b73e8193add4c279d3ccbf2885913cd53a06ee647db82e0f11b9645ca276af4",
+        "business_date": "2025-04-01",
+        "due_date": "2025-04-01",
+        "need_by": "2025-04-15",
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "item_name": "A4 paper",
+            "quantity": 100,
+            "unit": "sheets",
+            "held_units": 100,
+            "purchase_quantity": 0,
+            "purchase_cost": "0.00",
+            "available_date": "2025-04-01",
+            "sale_amount": "6.25"
+          },
+          {
+            "line_id": "LINE-2",
+            "item_name": "Cardstock",
+            "quantity": 200,
+            "unit": "sheets",
+            "held_units": 200,
+            "purchase_quantity": 0,
+            "purchase_cost": "0.00",
+            "available_date": "2025-04-01",
+            "sale_amount": "37.50"
+          }
+        ],
+        "required_approvals": [],
+        "sale_amount": "43.75",
+        "purchase_cost": "0.00",
+        "fully_fulfilled_scope": true,
+        "remainder_line_ids": []
+      },
+      "fulfillment": null,
+      "approvals": [],
+      "financial": {
+        "as_of": "2025-01-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45059.70",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45059.70",
+        "inventory_value": "4940.30",
+        "total_assets": "50000.00",
+        "ledger_version": 19,
+        "completed_orders": 0,
+        "partial_orders": 0
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [
+            "get_stock_level",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ]
+    }
+  },
+  "actual_agent_trace": [
+    {
+      "agent_id": "inventory_supply",
+      "tool_names": [
+        "assess_request_inventory",
+        "inspect_inventory",
+        "inspect_item_stock",
+        "estimate_replenishment"
+      ],
+      "model_calls": 5,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "agent_id": "quotation",
+      "tool_names": [
+        "retrieve_quote_context",
+        "calculate_quote"
+      ],
+      "model_calls": 3,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "agent_id": "sales_finance",
+      "tool_names": [
+        "inspect_cash",
+        "stage_settlement",
+        "reconcile_finances"
+      ],
+      "model_calls": 4,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "agent_id": "communication",
+      "tool_names": [
+        "render_public_response"
+      ],
+      "model_calls": 2,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "agent_id": "orchestrator",
+      "tool_names": [
+        "delegate_inventory",
+        "delegate_quotation",
+        "delegate_sales_finance",
+        "delegate_communication"
+      ],
+      "model_calls": 5,
+      "success": true,
+      "error_code": null
+    }
+  ],
+  "public_customer_response": {
+    "request_id": "REQ-1",
+    "outcome": "COMPLETED_SIMULATED",
+    "message": "SIMULATION ONLY. COMPLETED_SIMULATED. A4 paper: 100 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 6.25, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.; Cardstock: 200 sheets, unit price 0.1875, 0.00% discount; published quantity tier, line total 37.50, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.. Accepted total: 43.75 simulated dollars. Requested deadline: 2025-04-15. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+    "public_lines": [
+      {
+        "line_id": "LINE-1",
+        "description": "A4 paper",
+        "catalog_item": "A4 paper",
+        "quantity": 100,
+        "unit": "sheets",
+        "unit_price": "0.0625",
+        "discount_reason": "0.00% discount; published quantity tier",
+        "line_total": "6.25",
+        "outcome": "COMPLETED_SIMULATED",
+        "availability": "2025-04-01",
+        "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+        "reason_codes": [
+          "SIMULATED_SETTLEMENT_COMPLETE"
+        ]
+      },
+      {
+        "line_id": "LINE-2",
+        "description": "Cardstock",
+        "catalog_item": "Cardstock",
+        "quantity": 200,
+        "unit": "sheets",
+        "unit_price": "0.1875",
+        "discount_reason": "0.00% discount; published quantity tier",
+        "line_total": "37.50",
+        "outcome": "COMPLETED_SIMULATED",
+        "availability": "2025-04-01",
+        "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+        "reason_codes": [
+          "SIMULATED_SETTLEMENT_COMPLETE"
+        ]
+      }
+    ],
+    "total": "43.75",
+    "currency": "SIMULATED_DOLLAR",
+    "reasons": [],
+    "simulation_only": true
+  },
+  "settled_transaction_ids": [
+    20,
+    21
+  ],
+  "cash_after": "45103.45",
+  "api_restart_exact_replay": true,
+  "legacy_databases_never_opened": true,
+  "listener_closed_between_processes_and_after_stop": true,
+  "checks": [
+    "real_uvicorn_HTTP_process",
+    "five_actual_agents_in_quote_trace",
+    "public_projection_excludes_finance_and_history",
+    "operator_role_and_run_scope_required",
+    "explicit_acceptance_posts_two_verified_sales",
+    "API_restart_exact_replay_without_duplicate_sale",
+    "separate_unseeded_legacy_stores_never_opened"
+  ]
+}

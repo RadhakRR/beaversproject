@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="3100" viewBox="0 0 2000 3100" role="img" aria-labelledby="title description">
+<title id="title">Implemented five-agent workflow and complete E9 tool-to-helper mapping</title>
+<desc id="description">Five agents, nineteen custom tools, purposes, application-bound inputs and outputs, actual conditional helper chains.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#365b72"/></marker></defs>
+<rect width="2000" height="3100" fill="#f7f9fc"/><g font-family="Segoe UI,Arial,sans-serif" fill="#203047">
+<text x="35" y="48" font-size="31" font-weight="700">Implemented workflow: five agents / 19 custom tools / seven actual starter helpers</text>
+<text x="35" y="82" font-size="20" font-weight="400">All tool() calls have zero model-supplied arguments; the application binds the request, date, exact terms and trusted authority.</text>
+<rect x="540" y="110" width="920" height="95" rx="10" fill="#e5eef8" stroke="#849bb3"/>
+<text x="556" y="140" font-size="22" font-weight="700">Application -&gt; OrchestratorAgent</text>
+<text x="556" y="170" font-size="18" font-weight="400">Bound command -&gt; specialist delegation -&gt; validated JSON result -&gt; public/operator projection.</text>
+<polyline points="1000,205 1000,240 255,240 255,280" fill="none" stroke="#365b72" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="280" width="450" height="128" rx="10" fill="#e5eef8" stroke="#849bb3"/>
+<text x="46" y="310" font-size="22" font-weight="700">Inventory &amp; Supply</text>
+<text x="46" y="340" font-size="18" font-weight="400">inventory_supply</text>
+<text x="46" y="364" font-size="18" font-weight="400">InventorySupplyService</text>
+<text x="46" y="388" font-size="18" font-weight="400">4 tools: resolve lines, stock, supply</text>
+<polyline points="1000,205 1000,240 750,240 750,280" fill="none" stroke="#365b72" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="525" y="280" width="450" height="128" rx="10" fill="#e5eef8" stroke="#849bb3"/>
+<text x="541" y="310" font-size="22" font-weight="700">Quotation</text>
+<text x="541" y="340" font-size="18" font-weight="400">quotation</text>
+<text x="541" y="364" font-size="18" font-weight="400">QuotationService</text>
+<text x="541" y="388" font-size="18" font-weight="400">2 tools: history, quote calculation</text>
+<polyline points="1000,205 1000,240 1245,240 1245,280" fill="none" stroke="#365b72" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1020" y="280" width="450" height="128" rx="10" fill="#e5eef8" stroke="#849bb3"/>
+<text x="1036" y="310" font-size="22" font-weight="700">Sales &amp; Finance</text>
+<text x="1036" y="340" font-size="18" font-weight="400">sales_finance</text>
+<text x="1036" y="364" font-size="18" font-weight="400">SettlementService</text>
+<text x="1036" y="388" font-size="18" font-weight="400">8 tools: stage, authorize, settle, finance</text>
+<polyline points="1000,205 1000,240 1740,240 1740,280" fill="none" stroke="#365b72" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1515" y="280" width="450" height="128" rx="10" fill="#e5eef8" stroke="#849bb3"/>
+<text x="1531" y="310" font-size="22" font-weight="700">Communication</text>
+<text x="1531" y="340" font-size="18" font-weight="400">communication</text>
+<text x="1531" y="364" font-size="18" font-weight="400">PublicResponseService</text>
+<text x="1531" y="388" font-size="18" font-weight="400">1 tool: public-fact response</text>
+<text x="35" y="445" font-size="21" font-weight="700">QUOTE: inventory -&gt; quotation -&gt; finance staging -&gt; communication. Other commands: finance -&gt; communication.</text>
+<text x="35" y="478" font-size="19" font-weight="400">Results return via the orchestrator. Shared reads are validation; only authorized Sales &amp; Finance settlement posts business ledger rows.</text>
+<text x="35" y="514" font-size="19" font-weight="400">Helpers below are actual functions in projectstarter/project_starter.py. Services, repositories and typed state are not additional agents.</text>
+<text x="35" y="565" font-size="22" font-weight="700">Owner / custom tool()</text>
+<text x="565" y="565" font-size="22" font-weight="700">Purpose and application-bound input -&gt; output</text>
+<text x="1235" y="565" font-size="22" font-weight="700">Actual starter helper chain / no-helper operation</text>
+<rect x="25" y="590" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="619" font-size="18" font-weight="700">orchestrator</text>
+<text x="40" y="646" font-size="19" font-weight="700">delegate_inventory()</text>
+<text x="565" y="617" font-size="18" font-weight="400">Delegate inventory task. Bound date/state -&gt; specialist JSON</text>
+<text x="1235" y="617" font-size="17" font-weight="400">Indirect via inventory_supply; no direct helper</text>
+<rect x="25" y="712" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="741" font-size="18" font-weight="700">orchestrator</text>
+<text x="40" y="768" font-size="19" font-weight="700">delegate_quotation()</text>
+<text x="565" y="739" font-size="18" font-weight="400">Delegate quotation task. Bound state -&gt; specialist JSON</text>
+<text x="1235" y="739" font-size="17" font-weight="400">Indirect via quotation; no direct helper</text>
+<rect x="25" y="834" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="863" font-size="18" font-weight="700">orchestrator</text>
+<text x="40" y="890" font-size="19" font-weight="700">delegate_sales_finance()</text>
+<text x="565" y="861" font-size="18" font-weight="400">Delegate finance task. Bound command/authority -&gt; specialist JSON</text>
+<text x="1235" y="861" font-size="17" font-weight="400">Indirect via sales_finance; no direct helper</text>
+<rect x="25" y="956" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="985" font-size="18" font-weight="700">orchestrator</text>
+<text x="40" y="1012" font-size="19" font-weight="700">delegate_communication()</text>
+<text x="565" y="983" font-size="18" font-weight="400">Delegate public response. Bound public projection -&gt; specialist</text>
+<text x="565" y="1006" font-size="18" font-weight="400">JSON</text>
+<text x="1235" y="983" font-size="17" font-weight="400">Indirect via communication; no starter helper</text>
+<rect x="25" y="1078" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="1107" font-size="18" font-weight="700">inventory_supply</text>
+<text x="40" y="1134" font-size="19" font-weight="700">assess_request_inventory()</text>
+<text x="565" y="1105" font-size="18" font-weight="400">Resolve lines and supply feasibility. Request/date -&gt;</text>
+<text x="565" y="1128" font-size="18" font-weight="400">InventoryPlan</text>
+<text x="1235" y="1105" font-size="17" font-weight="400">get_all_inventory; get_cash_balance; get_stock_level;</text>
+<text x="1235" y="1126" font-size="17" font-weight="400">get_supplier_delivery_date (shortages only)</text>
+<rect x="25" y="1200" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="1229" font-size="18" font-weight="700">inventory_supply</text>
+<text x="40" y="1256" font-size="19" font-weight="700">inspect_inventory()</text>
+<text x="565" y="1227" font-size="18" font-weight="400">Read dated inventory. Bound cutoff -&gt; positive stock map</text>
+<text x="1235" y="1227" font-size="17" font-weight="400">get_all_inventory</text>
+<rect x="25" y="1322" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="1351" font-size="18" font-weight="700">inventory_supply</text>
+<text x="40" y="1378" font-size="19" font-weight="700">inspect_item_stock()</text>
+<text x="565" y="1349" font-size="18" font-weight="400">Check each resolved item. Bound item/cutoff -&gt; stock</text>
+<text x="565" y="1372" font-size="18" font-weight="400">observation(s)</text>
+<text x="1235" y="1349" font-size="17" font-weight="400">get_stock_level</text>
+<rect x="25" y="1444" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="1473" font-size="18" font-weight="700">inventory_supply</text>
+<text x="40" y="1500" font-size="19" font-weight="700">estimate_replenishment()</text>
+<text x="565" y="1471" font-size="18" font-weight="400">Estimate shortage availability. Bound date/shortage -&gt; supplier</text>
+<text x="565" y="1494" font-size="18" font-weight="400">date</text>
+<text x="1235" y="1471" font-size="17" font-weight="400">get_supplier_delivery_date</text>
+<rect x="25" y="1566" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="1595" font-size="18" font-weight="700">quotation</text>
+<text x="40" y="1622" font-size="19" font-weight="700">retrieve_quote_context()</text>
+<text x="565" y="1593" font-size="18" font-weight="400">Fetch bounded internal history. Bound first catalog term/limit 5</text>
+<text x="565" y="1616" font-size="18" font-weight="400">-&gt; history</text>
+<text x="1235" y="1593" font-size="17" font-weight="400">search_quote_history</text>
+<rect x="25" y="1688" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="1717" font-size="18" font-weight="700">quotation</text>
+<text x="40" y="1744" font-size="19" font-weight="700">calculate_quote()</text>
+<text x="565" y="1715" font-size="18" font-weight="400">Price lines and save quote revision. Request/policy -&gt;</text>
+<text x="565" y="1738" font-size="18" font-weight="400">QuotationAssessment</text>
+<text x="1235" y="1715" font-size="17" font-weight="400">get_all_inventory; get_cash_balance; get_stock_level;</text>
+<text x="1235" y="1736" font-size="17" font-weight="400">get_supplier_delivery_date (shortages only); search_quote_history</text>
+<rect x="25" y="1810" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="1839" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="1866" font-size="19" font-weight="700">inspect_cash()</text>
+<text x="565" y="1837" font-size="18" font-weight="400">Read dated cash evidence. Bound cutoff -&gt; internal cash</text>
+<text x="565" y="1860" font-size="18" font-weight="400">observation</text>
+<text x="1235" y="1837" font-size="17" font-weight="400">get_cash_balance</text>
+<rect x="25" y="1932" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="1961" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="1988" font-size="19" font-weight="700">stage_settlement()</text>
+<text x="565" y="1959" font-size="18" font-weight="400">Revalidate and stage terms. Exact quote/subset -&gt; SettlementPlan</text>
+<text x="1235" y="1959" font-size="17" font-weight="400">get_all_inventory; get_cash_balance; get_stock_level;</text>
+<text x="1235" y="1980" font-size="17" font-weight="400">get_supplier_delivery_date (shortages only)</text>
+<rect x="25" y="2054" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="2083" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2110" font-size="19" font-weight="700">record_plan_approval()</text>
+<text x="565" y="2081" font-size="18" font-weight="400">Persist an external manager decision. Bound confirmation/manager</text>
+<text x="565" y="2104" font-size="18" font-weight="400">-&gt; Approval</text>
+<text x="1235" y="2081" font-size="17" font-weight="400">get_all_inventory; get_cash_balance; get_stock_level;</text>
+<text x="1235" y="2102" font-size="17" font-weight="400">get_supplier_delivery_date (shortages only)</text>
+<rect x="25" y="2176" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="2205" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2232" font-size="19" font-weight="700">commit_authorized_settlement()</text>
+<text x="565" y="2203" font-size="18" font-weight="400">Accept terms; settle or await supply. Bound acceptance/sales role</text>
+<text x="565" y="2226" font-size="18" font-weight="400">-&gt; order / IDs</text>
+<text x="1235" y="2203" font-size="17" font-weight="400">get_all_inventory; get_cash_balance; get_stock_level;</text>
+<text x="1235" y="2224" font-size="17" font-weight="400">get_supplier_delivery_date (shortages only); create_transaction;</text>
+<text x="1235" y="2245" font-size="17" font-weight="400">generate_financial_report (nested cash/stock)</text>
+<rect x="25" y="2298" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="2327" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2354" font-size="19" font-weight="700">advance_supply()</text>
+<text x="565" y="2325" font-size="18" font-weight="400">Settle authorized due events. Bound date/roles -&gt; AdvanceResult</text>
+<text x="1235" y="2325" font-size="17" font-weight="400">create_transaction; generate_financial_report -&gt; get_cash_balance +</text>
+<text x="1235" y="2346" font-size="17" font-weight="400">get_stock_level (when due)</text>
+<rect x="25" y="2420" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="2449" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2476" font-size="19" font-weight="700">cancel_pending_order()</text>
+<text x="565" y="2447" font-size="18" font-weight="400">Release owned pending commitments. Bound order/version/role -&gt;</text>
+<text x="565" y="2470" font-size="18" font-weight="400">cancelled order</text>
+<text x="1235" y="2447" font-size="17" font-weight="400">No direct starter helper in action; repository controls; finance tool</text>
+<text x="1235" y="2468" font-size="17" font-weight="400">runs separately</text>
+<rect x="25" y="2542" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="2571" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2598" font-size="19" font-weight="700">inspect_order()</text>
+<text x="565" y="2569" font-size="18" font-weight="400">Read scoped saved order. Bound order/run/request -&gt; order</text>
+<text x="1235" y="2569" font-size="17" font-weight="400">No direct starter helper in action; repository read; finance tool runs</text>
+<text x="1235" y="2590" font-size="17" font-weight="400">separately</text>
+<rect x="25" y="2664" width="1950" height="122" fill="#eaf0f7" stroke="#c7d4e0"/>
+<text x="40" y="2693" font-size="18" font-weight="700">sales_finance</text>
+<text x="40" y="2720" font-size="19" font-weight="700">reconcile_finances()</text>
+<text x="565" y="2691" font-size="18" font-weight="400">Verify cash, stock and assets. Bound business clock -&gt;</text>
+<text x="565" y="2714" font-size="18" font-weight="400">FinancialSnapshot</text>
+<text x="1235" y="2691" font-size="17" font-weight="400">generate_financial_report -&gt; get_cash_balance + get_stock_level</text>
+<rect x="25" y="2786" width="1950" height="122" fill="#ffffff" stroke="#c7d4e0"/>
+<text x="40" y="2815" font-size="18" font-weight="700">communication</text>
+<text x="40" y="2842" font-size="19" font-weight="700">render_public_response()</text>
+<text x="565" y="2813" font-size="18" font-weight="400">Emit validated public facts. Bound CustomerResponse -&gt; exact</text>
+<text x="565" y="2836" font-size="18" font-weight="400">JSON/text</text>
+<text x="1235" y="2813" font-size="17" font-weight="400">No starter helper; PublicResponseService; no exposed database tool</text>
+<text x="35" y="2945" font-size="19" font-weight="400">Conditional execution: shortage-specific reads, eligible quote staging, separately confirmed authority, due events and exact replay affect calls.</text>
+<text x="35" y="2980" font-size="19" font-weight="400">cancel_pending_order / inspect_order have no direct helper in their action; inspect_cash and reconcile_finances still run as separate finance tools.</text>
+<text x="35" y="3015" font-size="19" font-weight="400">Evidence: tool-helper-mapping.csv; workflow/fulfillment.py; quotation and settlement services/repositories; actual helper adapter.</text>
+<text x="35" y="3050" font-size="19" font-weight="400">Runtime proof observed all seven helpers. Synthetic success is separate from the official dataset evaluation.</text>
+</g></svg>

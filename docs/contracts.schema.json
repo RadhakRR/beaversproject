@@ -1,0 +1,4274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fulfillment contracts implemented through Step 9 official evaluation",
+  "description": "Implemented Pydantic request, quotation, settlement, workflow, workspace and evaluation contracts. Schema does not establish external assessment acceptance; business criteria are independently audited.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "payload"
+  ],
+  "properties": {
+    "contract": {
+      "type": "string",
+      "enum": [
+        "SalesRequest",
+        "RequestLine",
+        "InventoryDecision",
+        "InventoryPlan",
+        "QuotationLine",
+        "Quote",
+        "Approval",
+        "Acceptance",
+        "TransactionIntent",
+        "FulfillmentLine",
+        "FulfillmentResult",
+        "FinancialSnapshot",
+        "PublicLine",
+        "CustomerResponse",
+        "EvaluationResult",
+        "SupplyCommitment",
+        "ActionReceipt",
+        "QuotationAssessment",
+        "StageSettlementCommand",
+        "PlanApprovalCommand",
+        "AdvanceCommand",
+        "CancelPendingCommand",
+        "SettlementPlanLine",
+        "SettlementPlan",
+        "AdvanceResult",
+        "WorkflowCommand",
+        "AgentTrace",
+        "WorkflowToolTrace",
+        "WorkflowResult",
+        "FulfillmentInfo",
+        "InitializeWorkspace",
+        "WorkspaceInitialized",
+        "PublicOffer",
+        "PublicWorkflowResponse",
+        "RequestSummary",
+        "FulfillmentRunView",
+        "PublicRequestView",
+        "OperatorRequestView",
+        "EvaluationInputRow",
+        "LineEvaluationEvidence",
+        "EvaluationCriterion",
+        "OfficialEvaluationReport"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "SalesRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "source_row": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Source Row",
+          "type": "integer"
+        },
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 16000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "request_date": {
+          "format": "date",
+          "title": "Request Date",
+          "type": "string"
+        },
+        "need_by": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Need By"
+        },
+        "fulfillment_policy": {
+          "default": "ALL_OR_NOTHING",
+          "enum": [
+            "ALL_OR_NOTHING",
+            "EXPLICIT_PARTIAL"
+          ],
+          "title": "Fulfillment Policy",
+          "type": "string"
+        },
+        "requested_discount_rate": {
+          "anyOf": [
+            {
+              "exclusiveMaximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Requested Discount Rate"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "source_row",
+        "source_sha256",
+        "text",
+        "request_date"
+      ],
+      "title": "SalesRequest",
+      "type": "object"
+    },
+    "RequestLine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "raw_description": {
+          "title": "Raw Description",
+          "type": "string"
+        },
+        "raw_unit": {
+          "title": "Raw Unit",
+          "type": "string"
+        },
+        "requested_quantity": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "maximum": 1000000000,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Requested Quantity"
+        },
+        "catalog_item": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Catalog Item"
+        },
+        "quantity_in_units": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "maximum": 1000000000,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity In Units"
+        },
+        "resolution": {
+          "enum": [
+            "RESOLVED",
+            "NEEDS_CLARIFICATION",
+            "UNSUPPORTED"
+          ],
+          "title": "Resolution",
+          "type": "string"
+        },
+        "attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Attributes",
+          "type": "object"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "line_id",
+        "raw_description",
+        "raw_unit",
+        "resolution",
+        "evidence"
+      ],
+      "title": "RequestLine",
+      "type": "object"
+    },
+    "InventoryDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "catalog_item": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Catalog Item"
+        },
+        "stock_as_of": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Stock As Of"
+        },
+        "held_units": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Held Units",
+          "type": "integer"
+        },
+        "spendable_stock": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Spendable Stock"
+        },
+        "shortage": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Shortage"
+        },
+        "supplier_eta": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Supplier Eta"
+        },
+        "outcome": {
+          "enum": [
+            "AVAILABLE",
+            "REPLENISHMENT_REQUIRED",
+            "NEEDS_CLARIFICATION",
+            "DECLINED"
+          ],
+          "title": "Outcome",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "line_id",
+        "catalog_item",
+        "stock_as_of",
+        "spendable_stock",
+        "shortage",
+        "supplier_eta",
+        "outcome",
+        "reason"
+      ],
+      "title": "InventoryDecision",
+      "type": "object"
+    },
+    "InventoryPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/RequestLine"
+          },
+          "maxItems": 50,
+          "minItems": 1,
+          "title": "Lines",
+          "type": "array"
+        },
+        "ledger_version": {
+          "minimum": 0,
+          "title": "Ledger Version",
+          "type": "integer"
+        },
+        "ledger_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Ledger Hash",
+          "type": "string"
+        },
+        "assessed_as_of": {
+          "title": "Assessed As Of",
+          "type": "string"
+        },
+        "need_by": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Need By"
+        },
+        "decisions": {
+          "items": {
+            "$ref": "#/$defs/InventoryDecision"
+          },
+          "title": "Decisions",
+          "type": "array"
+        },
+        "purchase_cost": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Purchase Cost"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request_id",
+        "lines",
+        "ledger_version",
+        "ledger_hash",
+        "assessed_as_of",
+        "need_by",
+        "decisions",
+        "purchase_cost"
+      ],
+      "title": "InventoryPlan",
+      "type": "object"
+    },
+    "QuotationLine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "catalog_item": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Catalog Item"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity"
+        },
+        "unit_price": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unit Price"
+        },
+        "discount_rate": {
+          "anyOf": [
+            {
+              "exclusiveMaximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Discount Rate"
+        },
+        "line_total": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Line Total"
+        },
+        "status": {
+          "enum": [
+            "QUOTABLE",
+            "NEEDS_CLARIFICATION",
+            "UNSUPPORTED",
+            "DECLINED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "line_id",
+        "catalog_item",
+        "quantity",
+        "unit_price",
+        "discount_rate",
+        "line_total",
+        "status",
+        "reason"
+      ],
+      "title": "QuotationLine",
+      "type": "object"
+    },
+    "Quote": {
+      "additionalProperties": false,
+      "properties": {
+        "quote_id": {
+          "title": "Quote Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "ledger_version": {
+          "minimum": 0,
+          "title": "Ledger Version",
+          "type": "integer"
+        },
+        "ledger_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Ledger Hash",
+          "type": "string"
+        },
+        "valid_until": {
+          "format": "date",
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/QuotationLine"
+          },
+          "maxItems": 50,
+          "minItems": 1,
+          "title": "Lines",
+          "type": "array"
+        },
+        "total": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Total"
+        },
+        "currency": {
+          "const": "SIMULATED_DOLLAR",
+          "default": "SIMULATED_DOLLAR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "quote_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Quote Hash",
+          "type": "string"
+        },
+        "policy_version": {
+          "const": "PRICING-V1-PROPOSED",
+          "default": "PRICING-V1-PROPOSED",
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "QUOTED",
+            "AWAITING_APPROVAL",
+            "NEEDS_CLARIFICATION",
+            "DECLINED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "complete_order_quote": {
+          "title": "Complete Order Quote",
+          "type": "boolean"
+        },
+        "approval_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Approval Reasons",
+          "type": "array"
+        },
+        "historical_context": {
+          "default": [],
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Historical Context",
+          "type": "array"
+        }
+      },
+      "required": [
+        "quote_id",
+        "request_id",
+        "revision",
+        "ledger_version",
+        "ledger_hash",
+        "valid_until",
+        "lines",
+        "total",
+        "assumptions",
+        "quote_hash",
+        "status",
+        "complete_order_quote",
+        "approval_reasons"
+      ],
+      "title": "Quote",
+      "type": "object"
+    },
+    "Approval": {
+      "additionalProperties": false,
+      "properties": {
+        "approval_id": {
+          "title": "Approval Id",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "PURCHASE",
+            "PRICING_EXCEPTION"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "plan_hash": {
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "approved": {
+          "title": "Approved",
+          "type": "boolean"
+        },
+        "actor": {
+          "title": "Actor",
+          "type": "string"
+        },
+        "simulated": {
+          "const": true,
+          "default": true,
+          "title": "Simulated",
+          "type": "boolean"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "approval_id",
+        "run_id",
+        "request_id",
+        "scope",
+        "plan_hash",
+        "approved",
+        "actor"
+      ],
+      "title": "Approval",
+      "type": "object"
+    },
+    "Acceptance": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "quote_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Quote Id",
+          "type": "string"
+        },
+        "quote_revision": {
+          "minimum": 1,
+          "title": "Quote Revision",
+          "type": "integer"
+        },
+        "quote_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Quote Hash",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "line_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 50,
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line Ids"
+        },
+        "partial_consent": {
+          "default": false,
+          "title": "Partial Consent",
+          "type": "boolean"
+        },
+        "action_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Action Id",
+          "type": "string"
+        },
+        "plan_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "confirmation": {
+          "const": true,
+          "title": "Confirmation",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "quote_id",
+        "quote_revision",
+        "quote_hash",
+        "business_date",
+        "action_id",
+        "plan_hash",
+        "confirmation"
+      ],
+      "title": "Acceptance",
+      "type": "object"
+    },
+    "TransactionIntent": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "title": "Action Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "order_id": {
+          "title": "Order Id",
+          "type": "string"
+        },
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "stock_orders",
+            "sales"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "integer"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Amount"
+        },
+        "effective_at": {
+          "title": "Effective At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action_id",
+        "request_id",
+        "order_id",
+        "line_id",
+        "type",
+        "item",
+        "quantity",
+        "amount",
+        "effective_at"
+      ],
+      "title": "TransactionIntent",
+      "type": "object"
+    },
+    "FulfillmentLine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "catalog_item": {
+          "title": "Catalog Item",
+          "type": "string"
+        },
+        "quantity": {
+          "title": "Quantity",
+          "type": "integer"
+        },
+        "unit": {
+          "default": "unit",
+          "title": "Unit",
+          "type": "string"
+        },
+        "transaction_ids": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Transaction Ids",
+          "type": "array"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Sale Amount"
+        },
+        "settled_at": {
+          "title": "Settled At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "line_id",
+        "catalog_item",
+        "quantity",
+        "transaction_ids",
+        "sale_amount",
+        "settled_at"
+      ],
+      "title": "FulfillmentLine",
+      "type": "object"
+    },
+    "FulfillmentResult": {
+      "additionalProperties": false,
+      "properties": {
+        "order_id": {
+          "title": "Order Id",
+          "type": "string"
+        },
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "AWAITING_SUPPLY",
+            "READY_TO_SETTLE",
+            "COMPLETED_SIMULATED",
+            "PARTIAL_SIMULATED",
+            "CANCELLED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "plan": {
+          "$ref": "#/$defs/SettlementPlan"
+        },
+        "lines": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/FulfillmentLine"
+          },
+          "title": "Lines",
+          "type": "array"
+        },
+        "transaction_ids": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Transaction Ids",
+          "type": "array"
+        },
+        "supply_commitments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/SupplyCommitment"
+          },
+          "title": "Supply Commitments",
+          "type": "array"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sale Amount"
+        },
+        "purchase_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Purchase Amount"
+        },
+        "handling_cash_before": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Handling Cash Before"
+        },
+        "handling_cash_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Handling Cash After"
+        },
+        "settlement_cash_before": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Settlement Cash Before"
+        },
+        "settlement_cash_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Settlement Cash After"
+        },
+        "attributable_cash_delta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Attributable Cash Delta"
+        },
+        "customer_message": {
+          "title": "Customer Message",
+          "type": "string"
+        },
+        "simulation_only": {
+          "const": true,
+          "default": true,
+          "title": "Simulation Only",
+          "type": "boolean"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "order_id",
+        "run_id",
+        "request_id",
+        "version",
+        "status",
+        "plan",
+        "handling_cash_before",
+        "handling_cash_after",
+        "customer_message"
+      ],
+      "title": "FulfillmentResult",
+      "type": "object"
+    },
+    "FinancialSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "as_of": {
+          "title": "As Of",
+          "type": "string"
+        },
+        "currency": {
+          "const": "SIMULATED_DOLLAR",
+          "default": "SIMULATED_DOLLAR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "cash_balance": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Cash Balance"
+        },
+        "encumbered_cash": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Encumbered Cash"
+        },
+        "spendable_cash": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Spendable Cash"
+        },
+        "inventory_value": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Inventory Value"
+        },
+        "total_assets": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Total Assets"
+        },
+        "ledger_version": {
+          "title": "Ledger Version",
+          "type": "integer"
+        },
+        "completed_orders": {
+          "title": "Completed Orders",
+          "type": "integer"
+        },
+        "partial_orders": {
+          "title": "Partial Orders",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "as_of",
+        "cash_balance",
+        "encumbered_cash",
+        "spendable_cash",
+        "inventory_value",
+        "total_assets",
+        "ledger_version",
+        "completed_orders",
+        "partial_orders"
+      ],
+      "title": "FinancialSnapshot",
+      "type": "object"
+    },
+    "PublicLine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "catalog_item": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Catalog Item"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "unit_price": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit Price"
+        },
+        "discount_reason": {
+          "title": "Discount Reason",
+          "type": "string"
+        },
+        "line_total": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line Total"
+        },
+        "outcome": {
+          "title": "Outcome",
+          "type": "string"
+        },
+        "availability": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Availability"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "reason_codes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reason Codes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "line_id",
+        "description",
+        "unit",
+        "discount_reason",
+        "outcome"
+      ],
+      "title": "PublicLine",
+      "type": "object"
+    },
+    "CustomerResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "RECEIVED",
+            "NEEDS_CLARIFICATION",
+            "DECLINED",
+            "QUOTED",
+            "AWAITING_APPROVAL",
+            "AWAITING_ACCEPTANCE",
+            "AWAITING_SUPPLY",
+            "READY_TO_SETTLE",
+            "COMPLETED_SIMULATED",
+            "PARTIAL_SIMULATED",
+            "CANCELLED",
+            "ERROR"
+          ],
+          "title": "Outcome",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "public_lines": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/PublicLine"
+          },
+          "title": "Public Lines",
+          "type": "array"
+        },
+        "total": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Total"
+        },
+        "currency": {
+          "const": "SIMULATED_DOLLAR",
+          "default": "SIMULATED_DOLLAR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "simulation_only": {
+          "const": true,
+          "default": true,
+          "title": "Simulation Only",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "outcome",
+        "message"
+      ],
+      "title": "CustomerResponse",
+      "type": "object"
+    },
+    "EvaluationResult": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "source_row": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Source Row",
+          "type": "integer"
+        },
+        "execution_index": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Execution Index",
+          "type": "integer"
+        },
+        "source_sha256": {
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "source_metadata": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Source Metadata",
+          "type": "object"
+        },
+        "request_text": {
+          "title": "Request Text",
+          "type": "string"
+        },
+        "raw_request_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Request Date"
+        },
+        "request_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Request Date"
+        },
+        "need_by": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Need By"
+        },
+        "execution_mode": {
+          "const": "OFFLINE_DETERMINISTIC",
+          "default": "OFFLINE_DETERMINISTIC",
+          "title": "Execution Mode",
+          "type": "string"
+        },
+        "model_identifier": {
+          "const": "offline-fulfillment-v1",
+          "default": "offline-fulfillment-v1",
+          "title": "Model Identifier",
+          "type": "string"
+        },
+        "decision_policy_version": {
+          "title": "Decision Policy Version",
+          "type": "string"
+        },
+        "final_status": {
+          "enum": [
+            "RECEIVED",
+            "NEEDS_CLARIFICATION",
+            "DECLINED",
+            "QUOTED",
+            "AWAITING_APPROVAL",
+            "AWAITING_ACCEPTANCE",
+            "AWAITING_SUPPLY",
+            "READY_TO_SETTLE",
+            "COMPLETED_SIMULATED",
+            "PARTIAL_SIMULATED",
+            "CANCELLED",
+            "ERROR"
+          ],
+          "title": "Final Status",
+          "type": "string"
+        },
+        "fully_fulfilled": {
+          "title": "Fully Fulfilled",
+          "type": "boolean"
+        },
+        "requested_line_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Requested Line Count"
+        },
+        "resolved_line_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Resolved Line Count"
+        },
+        "fulfilled_line_count": {
+          "title": "Fulfilled Line Count",
+          "type": "integer"
+        },
+        "customer_response": {
+          "$ref": "#/$defs/CustomerResponse"
+        },
+        "response_as_of": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response As Of"
+        },
+        "quote_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote Id"
+        },
+        "quote_revision": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote Revision"
+        },
+        "quote_complete": {
+          "default": false,
+          "title": "Quote Complete",
+          "type": "boolean"
+        },
+        "quote_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote Amount"
+        },
+        "priced_subtotal": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Priced Subtotal"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sale Amount"
+        },
+        "purchase_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Purchase Amount"
+        },
+        "handling_cash_before": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Handling Cash Before"
+        },
+        "handling_cash_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Handling Cash After"
+        },
+        "handling_cash_delta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Handling Cash Delta"
+        },
+        "handling_as_of": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Handling As Of"
+        },
+        "settlement_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Settlement At"
+        },
+        "settlement_cash_before": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Settlement Cash Before"
+        },
+        "settlement_cash_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Settlement Cash After"
+        },
+        "attributable_cash_delta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Attributable Cash Delta"
+        },
+        "transaction_ids": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Transaction Ids",
+          "type": "array"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "safe_error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Safe Error Code"
+        },
+        "line_evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/LineEvaluationEvidence"
+          },
+          "title": "Line Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "source_row",
+        "execution_index",
+        "source_sha256",
+        "source_metadata",
+        "request_text",
+        "raw_request_date",
+        "request_date",
+        "decision_policy_version",
+        "final_status",
+        "fully_fulfilled",
+        "requested_line_count",
+        "resolved_line_count",
+        "fulfilled_line_count",
+        "customer_response"
+      ],
+      "title": "EvaluationResult",
+      "type": "object"
+    },
+    "SupplyCommitment": {
+      "additionalProperties": false,
+      "properties": {
+        "commitment_id": {
+          "title": "Commitment Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "order_id": {
+          "title": "Order Id",
+          "type": "string"
+        },
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "catalog_item": {
+          "title": "Catalog Item",
+          "type": "string"
+        },
+        "purchase_quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Purchase Quantity",
+          "type": "integer"
+        },
+        "encumbered_cost": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Encumbered Cost"
+        },
+        "available_at": {
+          "title": "Available At",
+          "type": "string"
+        },
+        "scheduled_receipt_date": {
+          "format": "date",
+          "title": "Scheduled Receipt Date",
+          "type": "string"
+        },
+        "need_by": {
+          "format": "date",
+          "title": "Need By",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PENDING",
+            "RECEIVED_SIMULATED",
+            "CANCELLED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "plan_hash": {
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "approval_id": {
+          "title": "Approval Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "commitment_id",
+        "request_id",
+        "order_id",
+        "line_id",
+        "catalog_item",
+        "purchase_quantity",
+        "encumbered_cost",
+        "available_at",
+        "scheduled_receipt_date",
+        "need_by",
+        "status",
+        "plan_hash",
+        "approval_id"
+      ],
+      "title": "SupplyCommitment",
+      "type": "object"
+    },
+    "ActionReceipt": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "title": "Action Id",
+          "type": "string"
+        },
+        "fingerprint": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Fingerprint",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "result": {
+          "additionalProperties": true,
+          "title": "Result",
+          "type": "object"
+        }
+      },
+      "required": [
+        "action_id",
+        "fingerprint",
+        "kind",
+        "result"
+      ],
+      "title": "ActionReceipt",
+      "type": "object"
+    },
+    "QuotationAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/SalesRequest"
+        },
+        "inventory": {
+          "$ref": "#/$defs/InventoryPlan"
+        },
+        "quote": {
+          "$ref": "#/$defs/Quote"
+        },
+        "customer_message": {
+          "title": "Customer Message",
+          "type": "string"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        },
+        "evidence_current": {
+          "default": true,
+          "title": "Evidence Current",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request",
+        "inventory",
+        "quote",
+        "customer_message"
+      ],
+      "title": "QuotationAssessment",
+      "type": "object"
+    },
+    "StageSettlementCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "quote_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Quote Id",
+          "type": "string"
+        },
+        "quote_revision": {
+          "minimum": 1,
+          "title": "Quote Revision",
+          "type": "integer"
+        },
+        "quote_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Quote Hash",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "line_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 50,
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line Ids"
+        },
+        "partial_consent": {
+          "default": false,
+          "title": "Partial Consent",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "quote_id",
+        "quote_revision",
+        "quote_hash",
+        "business_date"
+      ],
+      "title": "StageSettlementCommand",
+      "type": "object"
+    },
+    "PlanApprovalCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "quote_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Quote Id",
+          "type": "string"
+        },
+        "quote_revision": {
+          "minimum": 1,
+          "title": "Quote Revision",
+          "type": "integer"
+        },
+        "quote_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Quote Hash",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "line_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 50,
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line Ids"
+        },
+        "partial_consent": {
+          "default": false,
+          "title": "Partial Consent",
+          "type": "boolean"
+        },
+        "action_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Action Id",
+          "type": "string"
+        },
+        "plan_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "confirmation": {
+          "const": true,
+          "title": "Confirmation",
+          "type": "boolean"
+        },
+        "scope": {
+          "enum": [
+            "PURCHASE",
+            "PRICING_EXCEPTION"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "approved": {
+          "title": "Approved",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "quote_id",
+        "quote_revision",
+        "quote_hash",
+        "business_date",
+        "action_id",
+        "plan_hash",
+        "confirmation",
+        "scope",
+        "approved"
+      ],
+      "title": "PlanApprovalCommand",
+      "type": "object"
+    },
+    "AdvanceCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Action Id",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "confirmation": {
+          "const": true,
+          "title": "Confirmation",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "action_id",
+        "business_date",
+        "confirmation"
+      ],
+      "title": "AdvanceCommand",
+      "type": "object"
+    },
+    "CancelPendingCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Action Id",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "confirmation": {
+          "const": true,
+          "title": "Confirmation",
+          "type": "boolean"
+        },
+        "order_id": {
+          "title": "Order Id",
+          "type": "string"
+        },
+        "expected_version": {
+          "minimum": 1,
+          "title": "Expected Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "action_id",
+        "business_date",
+        "confirmation",
+        "order_id",
+        "expected_version"
+      ],
+      "title": "CancelPendingCommand",
+      "type": "object"
+    },
+    "SettlementPlanLine": {
+      "additionalProperties": false,
+      "properties": {
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "item_name": {
+          "title": "Item Name",
+          "type": "string"
+        },
+        "quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "integer"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "held_units": {
+          "minimum": 0,
+          "title": "Held Units",
+          "type": "integer"
+        },
+        "purchase_quantity": {
+          "minimum": 0,
+          "title": "Purchase Quantity",
+          "type": "integer"
+        },
+        "purchase_cost": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Purchase Cost"
+        },
+        "available_date": {
+          "format": "date",
+          "title": "Available Date",
+          "type": "string"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Sale Amount"
+        }
+      },
+      "required": [
+        "line_id",
+        "item_name",
+        "quantity",
+        "unit",
+        "held_units",
+        "purchase_quantity",
+        "purchase_cost",
+        "available_date",
+        "sale_amount"
+      ],
+      "title": "SettlementPlanLine",
+      "type": "object"
+    },
+    "SettlementPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "quote_id": {
+          "title": "Quote Id",
+          "type": "string"
+        },
+        "quote_revision": {
+          "title": "Quote Revision",
+          "type": "integer"
+        },
+        "quote_hash": {
+          "title": "Quote Hash",
+          "type": "string"
+        },
+        "plan_hash": {
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "evidence_hash": {
+          "title": "Evidence Hash",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "due_date": {
+          "format": "date",
+          "title": "Due Date",
+          "type": "string"
+        },
+        "need_by": {
+          "format": "date",
+          "title": "Need By",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/SettlementPlanLine"
+          },
+          "title": "Lines",
+          "type": "array"
+        },
+        "required_approvals": {
+          "items": {
+            "enum": [
+              "PURCHASE",
+              "PRICING_EXCEPTION"
+            ],
+            "type": "string"
+          },
+          "title": "Required Approvals",
+          "type": "array"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Sale Amount"
+        },
+        "purchase_cost": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Purchase Cost"
+        },
+        "fully_fulfilled_scope": {
+          "title": "Fully Fulfilled Scope",
+          "type": "boolean"
+        },
+        "remainder_line_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Remainder Line Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "request_id",
+        "quote_id",
+        "quote_revision",
+        "quote_hash",
+        "plan_hash",
+        "evidence_hash",
+        "business_date",
+        "due_date",
+        "need_by",
+        "lines",
+        "required_approvals",
+        "sale_amount",
+        "purchase_cost",
+        "fully_fulfilled_scope",
+        "remainder_line_ids"
+      ],
+      "title": "SettlementPlan",
+      "type": "object"
+    },
+    "AdvanceResult": {
+      "additionalProperties": false,
+      "properties": {
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "settled_orders": {
+          "items": {
+            "$ref": "#/$defs/FulfillmentResult"
+          },
+          "title": "Settled Orders",
+          "type": "array"
+        },
+        "financial": {
+          "$ref": "#/$defs/FinancialSnapshot"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "business_date",
+        "settled_orders",
+        "financial"
+      ],
+      "title": "AdvanceResult",
+      "type": "object"
+    },
+    "WorkflowCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Action Id",
+          "type": "string"
+        },
+        "operation": {
+          "enum": [
+            "QUOTE",
+            "STAGE",
+            "APPROVE",
+            "ACCEPT",
+            "ADVANCE",
+            "CANCEL",
+            "STATUS",
+            "FINANCIAL"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "request": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SalesRequest"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "stage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StageSettlementCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "approval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PlanApprovalCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "acceptance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Acceptance"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "advance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AdvanceCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "cancel": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CancelPendingCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "run_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "request_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Request Id"
+        },
+        "order_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order Id"
+        },
+        "as_of": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "As Of"
+        },
+        "refresh": {
+          "default": false,
+          "title": "Refresh",
+          "type": "boolean"
+        },
+        "expected_revision": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Revision"
+        }
+      },
+      "required": [
+        "action_id",
+        "operation"
+      ],
+      "title": "WorkflowCommand",
+      "type": "object"
+    },
+    "AgentTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "enum": [
+            "orchestrator",
+            "inventory_supply",
+            "quotation",
+            "sales_finance",
+            "communication"
+          ],
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "tool_names": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tool Names",
+          "type": "array"
+        },
+        "model_calls": {
+          "title": "Model Calls",
+          "type": "integer"
+        },
+        "success": {
+          "title": "Success",
+          "type": "boolean"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        }
+      },
+      "required": [
+        "agent_id",
+        "tool_names",
+        "model_calls",
+        "success"
+      ],
+      "title": "AgentTrace",
+      "type": "object"
+    },
+    "WorkflowToolTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "tool_name": {
+          "title": "Tool Name",
+          "type": "string"
+        },
+        "helper_names": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Helper Names",
+          "type": "array"
+        },
+        "checkpoint_reused": {
+          "title": "Checkpoint Reused",
+          "type": "boolean"
+        },
+        "success": {
+          "title": "Success",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "agent_id",
+        "tool_name",
+        "helper_names",
+        "checkpoint_reused",
+        "success"
+      ],
+      "title": "WorkflowToolTrace",
+      "type": "object"
+    },
+    "WorkflowResult": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "title": "Action Id",
+          "type": "string"
+        },
+        "operation": {
+          "title": "Operation",
+          "type": "string"
+        },
+        "success": {
+          "title": "Success",
+          "type": "boolean"
+        },
+        "mode": {
+          "enum": [
+            "offline",
+            "live"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "agent_ids": {
+          "default": [
+            "orchestrator",
+            "inventory_supply",
+            "quotation",
+            "sales_finance",
+            "communication"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "title": "Agent Ids",
+          "type": "array"
+        },
+        "response": {
+          "$ref": "#/$defs/CustomerResponse"
+        },
+        "inventory": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/InventoryPlan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "assessment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/QuotationAssessment"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SettlementPlan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "approval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Approval"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "fulfillment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FulfillmentResult"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "advance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AdvanceResult"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "financial": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FinancialSnapshot"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "agent_trace": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/AgentTrace"
+          },
+          "title": "Agent Trace",
+          "type": "array"
+        },
+        "tool_trace": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/WorkflowToolTrace"
+          },
+          "title": "Tool Trace",
+          "type": "array"
+        },
+        "helper_call_names": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Helper Call Names",
+          "type": "array"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        },
+        "business_actions_may_have_committed": {
+          "default": false,
+          "title": "Business Actions May Have Committed",
+          "type": "boolean"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "action_id",
+        "operation",
+        "success",
+        "mode",
+        "model_id",
+        "response"
+      ],
+      "title": "WorkflowResult",
+      "type": "object"
+    },
+    "FulfillmentInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "default_workspace": {
+          "enum": [
+            "legacy",
+            "fulfillment"
+          ],
+          "title": "Default Workspace",
+          "type": "string"
+        },
+        "execution_mode": {
+          "enum": [
+            "offline",
+            "live"
+          ],
+          "title": "Execution Mode",
+          "type": "string"
+        },
+        "live_enabled": {
+          "title": "Live Enabled",
+          "type": "boolean"
+        },
+        "store_exists": {
+          "title": "Store Exists",
+          "type": "boolean"
+        },
+        "agent_ids": {
+          "default": [
+            "orchestrator",
+            "inventory_supply",
+            "quotation",
+            "sales_finance",
+            "communication"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "title": "Agent Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "default_workspace",
+        "execution_mode",
+        "live_enabled",
+        "store_exists"
+      ],
+      "title": "FulfillmentInfo",
+      "type": "object"
+    },
+    "InitializeWorkspace": {
+      "additionalProperties": false,
+      "properties": {
+        "confirmation": {
+          "const": true,
+          "title": "Confirmation",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "confirmation"
+      ],
+      "title": "InitializeWorkspace",
+      "type": "object"
+    },
+    "WorkspaceInitialized": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "CREATED",
+            "REOPENED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "WorkspaceInitialized",
+      "type": "object"
+    },
+    "PublicOffer": {
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "$ref": "#/$defs/StageSettlementCommand"
+        },
+        "plan_hash": {
+          "title": "Plan Hash",
+          "type": "string"
+        },
+        "sale_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Sale Amount"
+        },
+        "required_approvals": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Approvals",
+          "type": "array"
+        }
+      },
+      "required": [
+        "stage",
+        "plan_hash",
+        "sale_amount",
+        "required_approvals"
+      ],
+      "title": "PublicOffer",
+      "type": "object"
+    },
+    "PublicWorkflowResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "title": "Action Id",
+          "type": "string"
+        },
+        "success": {
+          "title": "Success",
+          "type": "boolean"
+        },
+        "response": {
+          "$ref": "#/$defs/CustomerResponse"
+        },
+        "offer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PublicOffer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "order_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order Id"
+        },
+        "order_version": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order Version"
+        },
+        "request_replayed": {
+          "default": false,
+          "title": "Request Replayed",
+          "type": "boolean"
+        },
+        "recovery_required": {
+          "default": false,
+          "title": "Recovery Required",
+          "type": "boolean"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        }
+      },
+      "required": [
+        "action_id",
+        "success",
+        "response"
+      ],
+      "title": "PublicWorkflowResponse",
+      "type": "object"
+    },
+    "RequestSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "source_row": {
+          "title": "Source Row",
+          "type": "integer"
+        },
+        "request_date": {
+          "format": "date",
+          "title": "Request Date",
+          "type": "string"
+        },
+        "outcome": {
+          "title": "Outcome",
+          "type": "string"
+        }
+      },
+      "required": [
+        "request_id",
+        "source_row",
+        "request_date",
+        "outcome"
+      ],
+      "title": "RequestSummary",
+      "type": "object"
+    },
+    "FulfillmentRunView": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "business_date": {
+          "format": "date",
+          "title": "Business Date",
+          "type": "string"
+        },
+        "requests": {
+          "items": {
+            "$ref": "#/$defs/RequestSummary"
+          },
+          "title": "Requests",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "business_date",
+        "requests"
+      ],
+      "title": "FulfillmentRunView",
+      "type": "object"
+    },
+    "PublicRequestView": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/SalesRequest"
+        },
+        "response": {
+          "$ref": "#/$defs/CustomerResponse"
+        },
+        "offer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PublicOffer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "order_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order Id"
+        },
+        "order_version": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Order Version"
+        },
+        "latest_quote_revision": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Latest Quote Revision"
+        },
+        "quote_reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StageSettlementCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request",
+        "response"
+      ],
+      "title": "PublicRequestView",
+      "type": "object"
+    },
+    "OperatorRequestView": {
+      "additionalProperties": false,
+      "properties": {
+        "public": {
+          "$ref": "#/$defs/PublicRequestView"
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SettlementPlan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "fulfillment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FulfillmentResult"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "approvals": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Approval"
+          },
+          "title": "Approvals",
+          "type": "array"
+        },
+        "financial": {
+          "$ref": "#/$defs/FinancialSnapshot"
+        },
+        "agent_trace": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/AgentTrace"
+          },
+          "title": "Agent Trace",
+          "type": "array"
+        },
+        "tool_trace": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/WorkflowToolTrace"
+          },
+          "title": "Tool Trace",
+          "type": "array"
+        }
+      },
+      "required": [
+        "public",
+        "financial"
+      ],
+      "title": "OperatorRequestView",
+      "type": "object"
+    },
+    "EvaluationInputRow": {
+      "additionalProperties": false,
+      "properties": {
+        "source_row": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Source Row",
+          "type": "integer"
+        },
+        "raw_fields": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Raw Fields",
+          "type": "object"
+        },
+        "request_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Request Date"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        }
+      },
+      "required": [
+        "source_row",
+        "raw_fields",
+        "request_date"
+      ],
+      "title": "EvaluationInputRow",
+      "type": "object"
+    },
+    "LineEvaluationEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "request_line": {
+          "$ref": "#/$defs/RequestLine"
+        },
+        "inventory_decision": {
+          "$ref": "#/$defs/InventoryDecision"
+        },
+        "quotation_line": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/QuotationLine"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request_line",
+        "inventory_decision"
+      ],
+      "title": "LineEvaluationEvidence",
+      "type": "object"
+    },
+    "EvaluationCriterion": {
+      "additionalProperties": false,
+      "properties": {
+        "criterion": {
+          "title": "Criterion",
+          "type": "string"
+        },
+        "required": {
+          "title": "Required",
+          "type": "integer"
+        },
+        "actual": {
+          "title": "Actual",
+          "type": "integer"
+        },
+        "met": {
+          "title": "Met",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "criterion",
+        "required",
+        "actual",
+        "met"
+      ],
+      "title": "EvaluationCriterion",
+      "type": "object"
+    },
+    "OfficialEvaluationReport": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "title": "Run Id",
+          "type": "string"
+        },
+        "dataset_kind": {
+          "enum": [
+            "OFFICIAL_20",
+            "SYNTHETIC_TEST_20"
+          ],
+          "title": "Dataset Kind",
+          "type": "string"
+        },
+        "execution_status": {
+          "enum": [
+            "COMPLETED",
+            "COMPLETED_WITH_ERRORS"
+          ],
+          "title": "Execution Status",
+          "type": "string"
+        },
+        "assessment_status": {
+          "enum": [
+            "MET",
+            "NOT_MET"
+          ],
+          "title": "Assessment Status",
+          "type": "string"
+        },
+        "evidence_integrity": {
+          "enum": [
+            "PASSED",
+            "FAILED"
+          ],
+          "title": "Evidence Integrity",
+          "type": "string"
+        },
+        "source_sha256": {
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "source_rows": {
+          "title": "Source Rows",
+          "type": "integer"
+        },
+        "result_rows": {
+          "title": "Result Rows",
+          "type": "integer"
+        },
+        "completed_requests": {
+          "title": "Completed Requests",
+          "type": "integer"
+        },
+        "partial_requests": {
+          "title": "Partial Requests",
+          "type": "integer"
+        },
+        "cash_changing_requests": {
+          "title": "Cash Changing Requests",
+          "type": "integer"
+        },
+        "legitimately_unfulfilled_requests": {
+          "title": "Legitimately Unfulfilled Requests",
+          "type": "integer"
+        },
+        "error_requests": {
+          "title": "Error Requests",
+          "type": "integer"
+        },
+        "outcome_counts": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Outcome Counts",
+          "type": "object"
+        },
+        "criteria": {
+          "items": {
+            "$ref": "#/$defs/EvaluationCriterion"
+          },
+          "title": "Criteria",
+          "type": "array"
+        },
+        "initial_cash": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Initial Cash"
+        },
+        "final_cash": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Final Cash"
+        },
+        "new_sales_revenue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "New Sales Revenue"
+        },
+        "new_purchase_cost": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "New Purchase Cost"
+        },
+        "final_settlement_date": {
+          "format": "date",
+          "title": "Final Settlement Date",
+          "type": "string"
+        },
+        "observed_agent_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Observed Agent Ids",
+          "type": "array"
+        },
+        "observed_helper_names": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Observed Helper Names",
+          "type": "array"
+        },
+        "decision_policy_version": {
+          "title": "Decision Policy Version",
+          "type": "string"
+        },
+        "execution_mode": {
+          "const": "OFFLINE_DETERMINISTIC",
+          "default": "OFFLINE_DETERMINISTIC",
+          "title": "Execution Mode",
+          "type": "string"
+        },
+        "model_identifier": {
+          "const": "offline-fulfillment-v1",
+          "default": "offline-fulfillment-v1",
+          "title": "Model Identifier",
+          "type": "string"
+        },
+        "paid_calls": {
+          "const": false,
+          "default": false,
+          "title": "Paid Calls",
+          "type": "boolean"
+        },
+        "live_provider": {
+          "const": "UNVERIFIED",
+          "default": "UNVERIFIED",
+          "title": "Live Provider",
+          "type": "string"
+        },
+        "findings": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Findings",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "dataset_kind",
+        "execution_status",
+        "assessment_status",
+        "evidence_integrity",
+        "source_sha256",
+        "source_rows",
+        "result_rows",
+        "completed_requests",
+        "partial_requests",
+        "cash_changing_requests",
+        "legitimately_unfulfilled_requests",
+        "error_requests",
+        "outcome_counts",
+        "criteria",
+        "initial_cash",
+        "final_cash",
+        "new_sales_revenue",
+        "new_purchase_cost",
+        "final_settlement_date",
+        "observed_agent_ids",
+        "observed_helper_names",
+        "decision_policy_version",
+        "findings"
+      ],
+      "title": "OfficialEvaluationReport",
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "SalesRequest"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/SalesRequest"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "RequestLine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/RequestLine"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "InventoryDecision"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/InventoryDecision"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "InventoryPlan"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/InventoryPlan"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "QuotationLine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/QuotationLine"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "Quote"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/Quote"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "Approval"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/Approval"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "Acceptance"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/Acceptance"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "TransactionIntent"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/TransactionIntent"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "FulfillmentLine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/FulfillmentLine"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "FulfillmentResult"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/FulfillmentResult"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "FinancialSnapshot"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/FinancialSnapshot"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "PublicLine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/PublicLine"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "CustomerResponse"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/CustomerResponse"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "EvaluationResult"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/EvaluationResult"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "SupplyCommitment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/SupplyCommitment"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "ActionReceipt"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/ActionReceipt"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "QuotationAssessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/QuotationAssessment"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "StageSettlementCommand"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/StageSettlementCommand"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "PlanApprovalCommand"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/PlanApprovalCommand"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "AdvanceCommand"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/AdvanceCommand"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "CancelPendingCommand"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/CancelPendingCommand"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "SettlementPlanLine"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/SettlementPlanLine"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "SettlementPlan"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/SettlementPlan"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "AdvanceResult"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/AdvanceResult"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "WorkflowCommand"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/WorkflowCommand"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "AgentTrace"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/AgentTrace"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "WorkflowToolTrace"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/WorkflowToolTrace"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "WorkflowResult"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/WorkflowResult"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "FulfillmentInfo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/FulfillmentInfo"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "InitializeWorkspace"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/InitializeWorkspace"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "WorkspaceInitialized"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/WorkspaceInitialized"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "PublicOffer"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/PublicOffer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "PublicWorkflowResponse"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/PublicWorkflowResponse"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "RequestSummary"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/RequestSummary"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "FulfillmentRunView"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/FulfillmentRunView"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "PublicRequestView"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/PublicRequestView"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "OperatorRequestView"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/OperatorRequestView"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "EvaluationInputRow"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/EvaluationInputRow"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "LineEvaluationEvidence"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/LineEvaluationEvidence"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "EvaluationCriterion"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/EvaluationCriterion"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "contract": {
+            "const": "OfficialEvaluationReport"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/OfficialEvaluationReport"
+          }
+        }
+      }
+    }
+  ]
+}

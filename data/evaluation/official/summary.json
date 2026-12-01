@@ -1,0 +1,74 @@
+{
+  "run_id": "submission-official-v1-0",
+  "dataset_kind": "OFFICIAL_20",
+  "execution_status": "COMPLETED",
+  "assessment_status": "NOT_MET",
+  "evidence_integrity": "PASSED",
+  "source_sha256": "a26c58045e1fa947e582bb850359f80a7baa5eeb4f6ecb092b7e413ad33a193d",
+  "source_rows": 20,
+  "result_rows": 20,
+  "completed_requests": 0,
+  "partial_requests": 0,
+  "cash_changing_requests": 0,
+  "legitimately_unfulfilled_requests": 20,
+  "error_requests": 0,
+  "outcome_counts": {
+    "NEEDS_CLARIFICATION": 17,
+    "DECLINED": 3
+  },
+  "criteria": [
+    {
+      "criterion": "official_result_rows",
+      "required": 20,
+      "actual": 20,
+      "met": true
+    },
+    {
+      "criterion": "completed_full_requests",
+      "required": 3,
+      "actual": 0,
+      "met": false
+    },
+    {
+      "criterion": "transaction_supported_cash_changing_requests",
+      "required": 3,
+      "actual": 0,
+      "met": false
+    },
+    {
+      "criterion": "legitimate_unfulfilled_requests",
+      "required": 1,
+      "actual": 20,
+      "met": true
+    }
+  ],
+  "initial_cash": "45059.70",
+  "final_cash": "45059.70",
+  "new_sales_revenue": "0.00",
+  "new_purchase_cost": "0.00",
+  "final_settlement_date": "2025-04-17",
+  "observed_agent_ids": [
+    "communication",
+    "inventory_supply",
+    "orchestrator",
+    "quotation",
+    "sales_finance"
+  ],
+  "observed_helper_names": [
+    "generate_financial_report",
+    "get_all_inventory",
+    "get_cash_balance",
+    "get_stock_level",
+    "get_supplier_delivery_date",
+    "search_quote_history"
+  ],
+  "decision_policy_version": "EVALUATION-DECISIONS-V1",
+  "execution_mode": "OFFLINE_DETERMINISTIC",
+  "model_identifier": "offline-fulfillment-v1",
+  "paid_calls": false,
+  "live_provider": "UNVERIFIED",
+  "findings": [
+    "Fewer than three fully settled requests; catalog/attribute/unit evidence and delivery feasibility require review.",
+    "Fewer than three distinct transaction-supported nonzero cash effects; no transactions were fabricated to satisfy the threshold."
+  ]
+}

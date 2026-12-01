@@ -1,0 +1,23 @@
+{
+  "method": "SQLite online backup within a source read transaction",
+  "source": "data/fulfillment/operations.db",
+  "packaged": "data/fulfillment/operations.db",
+  "tables": {
+    "action_receipts": 242,
+    "approvals": 0,
+    "fulfillment_events": 40,
+    "inventory": 18,
+    "order_lines": 2,
+    "orders": 1,
+    "quotations": 18,
+    "quote_requests": 100,
+    "quotes": 100,
+    "requests": 14,
+    "runs": 5,
+    "source_manifest": 1,
+    "transactions": 21
+  },
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "sha256": "b258e73ffb2e2402749be4fd95912b97d353e4478e2453c78f3508132f14f1ee"
+}

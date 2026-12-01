@@ -1,0 +1,2311 @@
+{
+  "initial": {
+    "as_of": "2025-01-01T23:59:59.999999",
+    "cash_balance": "45059.70",
+    "stock": {
+      "Paper plates": 748,
+      "100 lb cover stock": 636,
+      "Glossy paper": 587,
+      "Rolls of banner paper (36-inch width)": 546,
+      "Photo paper": 423,
+      "Cardstock": 595,
+      "Colored paper": 788,
+      "80 lb text paper": 249,
+      "Large poster paper (24x36 inches)": 699,
+      "Table covers": 736,
+      "Butcher paper": 365,
+      "Kraft paper": 493,
+      "Banner paper": 793,
+      "Presentation folders": 389,
+      "Patterned paper": 548,
+      "A4 paper": 272,
+      "Invitation cards": 526,
+      "Crepe paper": 234
+    },
+    "transactions": [
+      {
+        "transaction_id": 1,
+        "item_name": null,
+        "transaction_type": "sales",
+        "quantity": null,
+        "amount": "50000.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 2,
+        "item_name": "Paper plates",
+        "transaction_type": "stock_orders",
+        "quantity": 748.0,
+        "amount": "74.80",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 3,
+        "item_name": "100 lb cover stock",
+        "transaction_type": "stock_orders",
+        "quantity": 636.0,
+        "amount": "318.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 4,
+        "item_name": "Glossy paper",
+        "transaction_type": "stock_orders",
+        "quantity": 587.0,
+        "amount": "117.40",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 5,
+        "item_name": "Rolls of banner paper (36-inch width)",
+        "transaction_type": "stock_orders",
+        "quantity": 546.0,
+        "amount": "1365.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 6,
+        "item_name": "Photo paper",
+        "transaction_type": "stock_orders",
+        "quantity": 423.0,
+        "amount": "105.75",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 7,
+        "item_name": "Cardstock",
+        "transaction_type": "stock_orders",
+        "quantity": 595.0,
+        "amount": "89.25",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 8,
+        "item_name": "Colored paper",
+        "transaction_type": "stock_orders",
+        "quantity": 788.0,
+        "amount": "78.80",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 9,
+        "item_name": "80 lb text paper",
+        "transaction_type": "stock_orders",
+        "quantity": 249.0,
+        "amount": "99.60",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 10,
+        "item_name": "Large poster paper (24x36 inches)",
+        "transaction_type": "stock_orders",
+        "quantity": 699.0,
+        "amount": "699.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 11,
+        "item_name": "Table covers",
+        "transaction_type": "stock_orders",
+        "quantity": 736.0,
+        "amount": "1104.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 12,
+        "item_name": "Butcher paper",
+        "transaction_type": "stock_orders",
+        "quantity": 365.0,
+        "amount": "36.50",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 13,
+        "item_name": "Kraft paper",
+        "transaction_type": "stock_orders",
+        "quantity": 493.0,
+        "amount": "49.30",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 14,
+        "item_name": "Banner paper",
+        "transaction_type": "stock_orders",
+        "quantity": 793.0,
+        "amount": "237.90",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 15,
+        "item_name": "Presentation folders",
+        "transaction_type": "stock_orders",
+        "quantity": 389.0,
+        "amount": "194.50",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 16,
+        "item_name": "Patterned paper",
+        "transaction_type": "stock_orders",
+        "quantity": 548.0,
+        "amount": "82.20",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 17,
+        "item_name": "A4 paper",
+        "transaction_type": "stock_orders",
+        "quantity": 272.0,
+        "amount": "13.60",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 18,
+        "item_name": "Invitation cards",
+        "transaction_type": "stock_orders",
+        "quantity": 526.0,
+        "amount": "263.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 19,
+        "item_name": "Crepe paper",
+        "transaction_type": "stock_orders",
+        "quantity": 234.0,
+        "amount": "11.70",
+        "effective_at": "2025-01-01T00:00:00"
+      }
+    ],
+    "orders": [],
+    "events": [],
+    "receipt_counts": {},
+    "checks": {
+      "integrity": "ok",
+      "foreign_key_violations": 0
+    }
+  },
+  "final": {
+    "as_of": "2025-04-20T23:59:59.999999",
+    "cash_balance": "45147.80",
+    "stock": {
+      "Paper plates": 748,
+      "100 lb cover stock": 636,
+      "Glossy paper": 537,
+      "Rolls of banner paper (36-inch width)": 546,
+      "Photo paper": 403,
+      "Cardstock": 395,
+      "Colored paper": 738,
+      "80 lb text paper": 249,
+      "Large poster paper (24x36 inches)": 699,
+      "Table covers": 736,
+      "Butcher paper": 365,
+      "Kraft paper": 463,
+      "Banner paper": 793,
+      "Presentation folders": 389,
+      "Patterned paper": 548,
+      "A4 paper": 0,
+      "Invitation cards": 526,
+      "Crepe paper": 234,
+      "Recycled paper": 0
+    },
+    "transactions": [
+      {
+        "transaction_id": 1,
+        "item_name": null,
+        "transaction_type": "sales",
+        "quantity": null,
+        "amount": "50000.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 2,
+        "item_name": "Paper plates",
+        "transaction_type": "stock_orders",
+        "quantity": 748.0,
+        "amount": "74.80",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 3,
+        "item_name": "100 lb cover stock",
+        "transaction_type": "stock_orders",
+        "quantity": 636.0,
+        "amount": "318.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 4,
+        "item_name": "Glossy paper",
+        "transaction_type": "stock_orders",
+        "quantity": 587.0,
+        "amount": "117.40",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 5,
+        "item_name": "Rolls of banner paper (36-inch width)",
+        "transaction_type": "stock_orders",
+        "quantity": 546.0,
+        "amount": "1365.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 6,
+        "item_name": "Photo paper",
+        "transaction_type": "stock_orders",
+        "quantity": 423.0,
+        "amount": "105.75",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 7,
+        "item_name": "Cardstock",
+        "transaction_type": "stock_orders",
+        "quantity": 595.0,
+        "amount": "89.25",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 8,
+        "item_name": "Colored paper",
+        "transaction_type": "stock_orders",
+        "quantity": 788.0,
+        "amount": "78.80",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 9,
+        "item_name": "80 lb text paper",
+        "transaction_type": "stock_orders",
+        "quantity": 249.0,
+        "amount": "99.60",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 10,
+        "item_name": "Large poster paper (24x36 inches)",
+        "transaction_type": "stock_orders",
+        "quantity": 699.0,
+        "amount": "699.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 11,
+        "item_name": "Table covers",
+        "transaction_type": "stock_orders",
+        "quantity": 736.0,
+        "amount": "1104.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 12,
+        "item_name": "Butcher paper",
+        "transaction_type": "stock_orders",
+        "quantity": 365.0,
+        "amount": "36.50",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 13,
+        "item_name": "Kraft paper",
+        "transaction_type": "stock_orders",
+        "quantity": 493.0,
+        "amount": "49.30",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 14,
+        "item_name": "Banner paper",
+        "transaction_type": "stock_orders",
+        "quantity": 793.0,
+        "amount": "237.90",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 15,
+        "item_name": "Presentation folders",
+        "transaction_type": "stock_orders",
+        "quantity": 389.0,
+        "amount": "194.50",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 16,
+        "item_name": "Patterned paper",
+        "transaction_type": "stock_orders",
+        "quantity": 548.0,
+        "amount": "82.20",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 17,
+        "item_name": "A4 paper",
+        "transaction_type": "stock_orders",
+        "quantity": 272.0,
+        "amount": "13.60",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 18,
+        "item_name": "Invitation cards",
+        "transaction_type": "stock_orders",
+        "quantity": 526.0,
+        "amount": "263.00",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 19,
+        "item_name": "Crepe paper",
+        "transaction_type": "stock_orders",
+        "quantity": 234.0,
+        "amount": "11.70",
+        "effective_at": "2025-01-01T00:00:00"
+      },
+      {
+        "transaction_id": 20,
+        "item_name": "A4 paper",
+        "transaction_type": "sales",
+        "quantity": 100.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-01T23:59:59.999999"
+      },
+      {
+        "transaction_id": 21,
+        "item_name": "Cardstock",
+        "transaction_type": "sales",
+        "quantity": 200.0,
+        "amount": "37.50",
+        "effective_at": "2025-04-01T23:59:59.999999"
+      },
+      {
+        "transaction_id": 22,
+        "item_name": "Colored paper",
+        "transaction_type": "sales",
+        "quantity": 50.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-02T23:59:59.999999"
+      },
+      {
+        "transaction_id": 23,
+        "item_name": "Glossy paper",
+        "transaction_type": "sales",
+        "quantity": 50.0,
+        "amount": "12.50",
+        "effective_at": "2025-04-02T23:59:59.999999"
+      },
+      {
+        "transaction_id": 24,
+        "item_name": "Photo paper",
+        "transaction_type": "sales",
+        "quantity": 20.0,
+        "amount": "6.25",
+        "effective_at": "2025-04-03T23:59:59.999999"
+      },
+      {
+        "transaction_id": 25,
+        "item_name": "Kraft paper",
+        "transaction_type": "sales",
+        "quantity": 30.0,
+        "amount": "3.75",
+        "effective_at": "2025-04-03T23:59:59.999999"
+      },
+      {
+        "transaction_id": 26,
+        "item_name": "Recycled paper",
+        "transaction_type": "stock_orders",
+        "quantity": 100.0,
+        "amount": "8.00",
+        "effective_at": "2025-04-06T23:59:59.999999"
+      },
+      {
+        "transaction_id": 27,
+        "item_name": "Recycled paper",
+        "transaction_type": "sales",
+        "quantity": 100.0,
+        "amount": "10.00",
+        "effective_at": "2025-04-06T23:59:59.999999"
+      },
+      {
+        "transaction_id": 28,
+        "item_name": "A4 paper",
+        "transaction_type": "stock_orders",
+        "quantity": 228.0,
+        "amount": "11.40",
+        "effective_at": "2025-04-08T23:59:59.999999"
+      },
+      {
+        "transaction_id": 29,
+        "item_name": "A4 paper",
+        "transaction_type": "sales",
+        "quantity": 400.0,
+        "amount": "25.00",
+        "effective_at": "2025-04-08T23:59:59.999999"
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-9d617345a07c4bffb6b91ff6500aae2c",
+        "run_id": "submission-user-revised-v1-0",
+        "request_id": "REQ-16",
+        "version": 2,
+        "status": "COMPLETED_SIMULATED",
+        "plan": {
+          "run_id": "submission-user-revised-v1-0",
+          "request_id": "REQ-16",
+          "quote_id": "QUO-64becdd3de1343f39af54538c989ca0c",
+          "quote_revision": 1,
+          "quote_hash": "703459c66fb4b9bad6e06e2de449e39a797e9c1e9f922a55e53b5b6aedb910c4",
+          "plan_hash": "7d5b92a75a0da777906adf783c8be24b18e13f67cc362473d3b3a1a512b57afd",
+          "evidence_hash": "5b73e8193add4c279d3ccbf2885913cd53a06ee647db82e0f11b9645ca276af4",
+          "business_date": "2025-04-01",
+          "due_date": "2025-04-01",
+          "need_by": "2025-04-15",
+          "lines": [
+            {
+              "line_id": "LINE-1",
+              "item_name": "A4 paper",
+              "quantity": 100,
+              "unit": "sheets",
+              "held_units": 100,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-01",
+              "sale_amount": "6.25"
+            },
+            {
+              "line_id": "LINE-2",
+              "item_name": "Cardstock",
+              "quantity": 200,
+              "unit": "sheets",
+              "held_units": 200,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-01",
+              "sale_amount": "37.50"
+            }
+          ],
+          "required_approvals": [],
+          "sale_amount": "43.75",
+          "purchase_cost": "0.00",
+          "fully_fulfilled_scope": true,
+          "remainder_line_ids": []
+        },
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "quantity": 100,
+            "unit": "sheets",
+            "transaction_ids": [
+              20
+            ],
+            "sale_amount": "6.25",
+            "settled_at": "2025-04-01T23:59:59.999999Z"
+          },
+          {
+            "line_id": "LINE-2",
+            "catalog_item": "Cardstock",
+            "quantity": 200,
+            "unit": "sheets",
+            "transaction_ids": [
+              21
+            ],
+            "sale_amount": "37.50",
+            "settled_at": "2025-04-01T23:59:59.999999Z"
+          }
+        ],
+        "transaction_ids": [
+          20,
+          21
+        ],
+        "supply_commitments": [],
+        "sale_amount": "43.75",
+        "purchase_amount": "0.00",
+        "handling_cash_before": "45059.70",
+        "handling_cash_after": "45103.45",
+        "settlement_cash_before": "45059.70",
+        "settlement_cash_after": "45103.45",
+        "attributable_cash_delta": "43.75",
+        "customer_message": "SIMULATION ONLY. COMPLETED_SIMULATED: accepted sale total 43.75 simulated dollars. 100 sheets of A4 paper; 200 sheets of Cardstock. No physical shipment or real payment is claimed.",
+        "simulation_only": true,
+        "request_replayed": false
+      },
+      {
+        "order_id": "ORD-f8bb72d512e3408280f38b65b92065ec",
+        "run_id": "submission-user-revised-v1-0",
+        "request_id": "REQ-17",
+        "version": 2,
+        "status": "COMPLETED_SIMULATED",
+        "plan": {
+          "run_id": "submission-user-revised-v1-0",
+          "request_id": "REQ-17",
+          "quote_id": "QUO-9a36190561724443854943a42e63a3c9",
+          "quote_revision": 1,
+          "quote_hash": "e0fd658276bd781408f92fc270464665d1a288fb8023cb905d60b91b42b9dccb",
+          "plan_hash": "920e00cdc3a3c881fedc3249f5444b6a3e7f2c652fd6ccca3b750c76a74672a2",
+          "evidence_hash": "9523fe4508be1ddb37af084f760a8b75ab13d9e6978d0b049bd20fe4b4bda876",
+          "business_date": "2025-04-02",
+          "due_date": "2025-04-02",
+          "need_by": "2025-04-15",
+          "lines": [
+            {
+              "line_id": "LINE-1",
+              "item_name": "Colored paper",
+              "quantity": 50,
+              "unit": "sheets",
+              "held_units": 50,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-02",
+              "sale_amount": "6.25"
+            },
+            {
+              "line_id": "LINE-2",
+              "item_name": "Glossy paper",
+              "quantity": 50,
+              "unit": "sheets",
+              "held_units": 50,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-02",
+              "sale_amount": "12.50"
+            }
+          ],
+          "required_approvals": [],
+          "sale_amount": "18.75",
+          "purchase_cost": "0.00",
+          "fully_fulfilled_scope": true,
+          "remainder_line_ids": []
+        },
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "catalog_item": "Colored paper",
+            "quantity": 50,
+            "unit": "sheets",
+            "transaction_ids": [
+              22
+            ],
+            "sale_amount": "6.25",
+            "settled_at": "2025-04-02T23:59:59.999999Z"
+          },
+          {
+            "line_id": "LINE-2",
+            "catalog_item": "Glossy paper",
+            "quantity": 50,
+            "unit": "sheets",
+            "transaction_ids": [
+              23
+            ],
+            "sale_amount": "12.50",
+            "settled_at": "2025-04-02T23:59:59.999999Z"
+          }
+        ],
+        "transaction_ids": [
+          22,
+          23
+        ],
+        "supply_commitments": [],
+        "sale_amount": "18.75",
+        "purchase_amount": "0.00",
+        "handling_cash_before": "45103.45",
+        "handling_cash_after": "45122.20",
+        "settlement_cash_before": "45103.45",
+        "settlement_cash_after": "45122.20",
+        "attributable_cash_delta": "18.75",
+        "customer_message": "SIMULATION ONLY. COMPLETED_SIMULATED: accepted sale total 18.75 simulated dollars. 50 sheets of Colored paper; 50 sheets of Glossy paper. No physical shipment or real payment is claimed.",
+        "simulation_only": true,
+        "request_replayed": false
+      },
+      {
+        "order_id": "ORD-7726dc307c03496faff8f7ece70105df",
+        "run_id": "submission-user-revised-v1-0",
+        "request_id": "REQ-18",
+        "version": 2,
+        "status": "COMPLETED_SIMULATED",
+        "plan": {
+          "run_id": "submission-user-revised-v1-0",
+          "request_id": "REQ-18",
+          "quote_id": "QUO-656e12e5e316457898d2f8b9022e8715",
+          "quote_revision": 1,
+          "quote_hash": "637cde275781f4434b73d923784d024bbfee0249fa682ac1ec907fe83b777a09",
+          "plan_hash": "e9e9aad746c0b540614f54970c15608a2ec1396855a8c99005f5dc4d99ef29c0",
+          "evidence_hash": "18f39ded9f5e2c99d49fef8f32770b38d5b7018818b1421f5133e1783aee31d7",
+          "business_date": "2025-04-03",
+          "due_date": "2025-04-03",
+          "need_by": "2025-04-15",
+          "lines": [
+            {
+              "line_id": "LINE-1",
+              "item_name": "Photo paper",
+              "quantity": 20,
+              "unit": "sheets",
+              "held_units": 20,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-03",
+              "sale_amount": "6.25"
+            },
+            {
+              "line_id": "LINE-2",
+              "item_name": "Kraft paper",
+              "quantity": 30,
+              "unit": "sheets",
+              "held_units": 30,
+              "purchase_quantity": 0,
+              "purchase_cost": "0.00",
+              "available_date": "2025-04-03",
+              "sale_amount": "3.75"
+            }
+          ],
+          "required_approvals": [],
+          "sale_amount": "10.00",
+          "purchase_cost": "0.00",
+          "fully_fulfilled_scope": true,
+          "remainder_line_ids": []
+        },
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "catalog_item": "Photo paper",
+            "quantity": 20,
+            "unit": "sheets",
+            "transaction_ids": [
+              24
+            ],
+            "sale_amount": "6.25",
+            "settled_at": "2025-04-03T23:59:59.999999Z"
+          },
+          {
+            "line_id": "LINE-2",
+            "catalog_item": "Kraft paper",
+            "quantity": 30,
+            "unit": "sheets",
+            "transaction_ids": [
+              25
+            ],
+            "sale_amount": "3.75",
+            "settled_at": "2025-04-03T23:59:59.999999Z"
+          }
+        ],
+        "transaction_ids": [
+          24,
+          25
+        ],
+        "supply_commitments": [],
+        "sale_amount": "10.00",
+        "purchase_amount": "0.00",
+        "handling_cash_before": "45122.20",
+        "handling_cash_after": "45132.20",
+        "settlement_cash_before": "45122.20",
+        "settlement_cash_after": "45132.20",
+        "attributable_cash_delta": "10.00",
+        "customer_message": "SIMULATION ONLY. COMPLETED_SIMULATED: accepted sale total 10.00 simulated dollars. 20 sheets of Photo paper; 30 sheets of Kraft paper. No physical shipment or real payment is claimed.",
+        "simulation_only": true,
+        "request_replayed": false
+      },
+      {
+        "order_id": "ORD-acb61cdaf5574abfb5370c62249df695",
+        "run_id": "submission-user-revised-v1-0",
+        "request_id": "REQ-19",
+        "version": 2,
+        "status": "COMPLETED_SIMULATED",
+        "plan": {
+          "run_id": "submission-user-revised-v1-0",
+          "request_id": "REQ-19",
+          "quote_id": "QUO-ea53343f61d943fa885a9a1f0fb275dc",
+          "quote_revision": 1,
+          "quote_hash": "c0ccee8bd4079924d9a6146d16656bf4af2af9847a1543f7b34ccc92bc825a02",
+          "plan_hash": "fe74e13af513c2e12cb7dd5d9695ee47e70a553d9b33493d8a8bc14c09727469",
+          "evidence_hash": "77603395ec45ee0eb390570ac3461b266c82ce196bb31fc0b5dfad38e9e675dd",
+          "business_date": "2025-04-04",
+          "due_date": "2025-04-08",
+          "need_by": "2025-04-15",
+          "lines": [
+            {
+              "line_id": "LINE-1",
+              "item_name": "A4 paper",
+              "quantity": 400,
+              "unit": "sheets",
+              "held_units": 172,
+              "purchase_quantity": 228,
+              "purchase_cost": "11.40",
+              "available_date": "2025-04-08",
+              "sale_amount": "25.00"
+            }
+          ],
+          "required_approvals": [
+            "PURCHASE"
+          ],
+          "sale_amount": "25.00",
+          "purchase_cost": "11.40",
+          "fully_fulfilled_scope": true,
+          "remainder_line_ids": []
+        },
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "quantity": 400,
+            "unit": "sheets",
+            "transaction_ids": [
+              28,
+              29
+            ],
+            "sale_amount": "25.00",
+            "settled_at": "2025-04-08T23:59:59.999999Z"
+          }
+        ],
+        "transaction_ids": [
+          28,
+          29
+        ],
+        "supply_commitments": [
+          {
+            "commitment_id": "ORD-acb61cdaf5574abfb5370c62249df695:LINE-1",
+            "request_id": "REQ-19",
+            "order_id": "ORD-acb61cdaf5574abfb5370c62249df695",
+            "line_id": "LINE-1",
+            "catalog_item": "A4 paper",
+            "purchase_quantity": 228,
+            "encumbered_cost": "11.40",
+            "available_at": "2025-04-08T23:59:59.999999Z",
+            "scheduled_receipt_date": "2025-04-08",
+            "need_by": "2025-04-15",
+            "status": "RECEIVED_SIMULATED",
+            "plan_hash": "fe74e13af513c2e12cb7dd5d9695ee47e70a553d9b33493d8a8bc14c09727469",
+            "approval_id": "APR-84a55300aaef4e82b34196a138a6bdf1"
+          }
+        ],
+        "sale_amount": "25.00",
+        "purchase_amount": "11.40",
+        "handling_cash_before": "45132.20",
+        "handling_cash_after": "45132.20",
+        "settlement_cash_before": "45134.20",
+        "settlement_cash_after": "45147.80",
+        "attributable_cash_delta": "13.60",
+        "customer_message": "SIMULATION ONLY. COMPLETED_SIMULATED: accepted sale total 25.00 simulated dollars. 400 sheets of A4 paper. No physical shipment or real payment is claimed.",
+        "simulation_only": true,
+        "request_replayed": false
+      },
+      {
+        "order_id": "ORD-ea151ce487f14a8f9a21b48a673f753c",
+        "run_id": "submission-user-revised-v1-0",
+        "request_id": "REQ-20",
+        "version": 2,
+        "status": "COMPLETED_SIMULATED",
+        "plan": {
+          "run_id": "submission-user-revised-v1-0",
+          "request_id": "REQ-20",
+          "quote_id": "QUO-fb6c9b1ce30d4f3387ee8ff5099cc623",
+          "quote_revision": 1,
+          "quote_hash": "e723a3e08ec25e3bfcc46ce55428d731a9a3a4908cff226a4f87b0e4f897939a",
+          "plan_hash": "ea4b849336820891e5b8322994725a61f01e6794be8395a88d1ded81417f3a55",
+          "evidence_hash": "d8ae351c40785e9793e3074251a716f8f2ea2837ef864d5afc6e08f8bee237bd",
+          "business_date": "2025-04-05",
+          "due_date": "2025-04-06",
+          "need_by": "2025-04-15",
+          "lines": [
+            {
+              "line_id": "LINE-1",
+              "item_name": "Recycled paper",
+              "quantity": 100,
+              "unit": "sheets",
+              "held_units": 0,
+              "purchase_quantity": 100,
+              "purchase_cost": "8.00",
+              "available_date": "2025-04-06",
+              "sale_amount": "10.00"
+            }
+          ],
+          "required_approvals": [
+            "PURCHASE"
+          ],
+          "sale_amount": "10.00",
+          "purchase_cost": "8.00",
+          "fully_fulfilled_scope": true,
+          "remainder_line_ids": []
+        },
+        "lines": [
+          {
+            "line_id": "LINE-1",
+            "catalog_item": "Recycled paper",
+            "quantity": 100,
+            "unit": "sheets",
+            "transaction_ids": [
+              26,
+              27
+            ],
+            "sale_amount": "10.00",
+            "settled_at": "2025-04-06T23:59:59.999999Z"
+          }
+        ],
+        "transaction_ids": [
+          26,
+          27
+        ],
+        "supply_commitments": [
+          {
+            "commitment_id": "ORD-ea151ce487f14a8f9a21b48a673f753c:LINE-1",
+            "request_id": "REQ-20",
+            "order_id": "ORD-ea151ce487f14a8f9a21b48a673f753c",
+            "line_id": "LINE-1",
+            "catalog_item": "Recycled paper",
+            "purchase_quantity": 100,
+            "encumbered_cost": "8.00",
+            "available_at": "2025-04-06T23:59:59.999999Z",
+            "scheduled_receipt_date": "2025-04-06",
+            "need_by": "2025-04-15",
+            "status": "RECEIVED_SIMULATED",
+            "plan_hash": "ea4b849336820891e5b8322994725a61f01e6794be8395a88d1ded81417f3a55",
+            "approval_id": "APR-1872ca27a1ce4edbbe345991ba09ace8"
+          }
+        ],
+        "sale_amount": "10.00",
+        "purchase_amount": "8.00",
+        "handling_cash_before": "45132.20",
+        "handling_cash_after": "45132.20",
+        "settlement_cash_before": "45132.20",
+        "settlement_cash_after": "45134.20",
+        "attributable_cash_delta": "2.00",
+        "customer_message": "SIMULATION ONLY. COMPLETED_SIMULATED: accepted sale total 10.00 simulated dollars. 100 sheets of Recycled paper. No physical shipment or real payment is claimed.",
+        "simulation_only": true,
+        "request_replayed": false
+      }
+    ],
+    "events": [
+      {
+        "event_id": 1,
+        "action_id": "BEFORE-01",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-01-01",
+        "audit_utc": "2026-11-28T20:45:58.955423+00:00",
+        "detail": {
+          "fingerprint": "2c7d891fba3f7a3808115d8ad2702141651afa7467e46309205eaa83f19ed590"
+        }
+      },
+      {
+        "event_id": 2,
+        "action_id": "BEFORE-01",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.053556+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 3,
+        "action_id": "BEFORE-01",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.133500+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 4,
+        "action_id": "QUOTE-01",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.166484+00:00",
+        "detail": {
+          "fingerprint": "e4f0161348bb755fa69b491962cdd535b037d0b0b0921a2f1712d596b0225384"
+        }
+      },
+      {
+        "event_id": 5,
+        "action_id": "QUOTE-01",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.406721+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 6,
+        "action_id": "BEFORE-16",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.436484+00:00",
+        "detail": {
+          "fingerprint": "7965f7d166bc6ff458e3cfc3d2b2146ffc18a1ae129a8181a5f6288c1ba74e0f"
+        }
+      },
+      {
+        "event_id": 7,
+        "action_id": "BEFORE-16",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.506911+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 8,
+        "action_id": "BEFORE-16",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.606192+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 9,
+        "action_id": "QUOTE-16",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.656416+00:00",
+        "detail": {
+          "fingerprint": "56fe798713cd0a18e9f3fac077ea05441463d8609311fd9f4487b5dcf3161eeb"
+        }
+      },
+      {
+        "event_id": 10,
+        "action_id": "QUOTE-16",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.912643+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 11,
+        "action_id": "ACCEPT-16",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:45:59.922372+00:00",
+        "detail": {
+          "fingerprint": "8da1df25a7ad7d0e5e72bc44c4b268d64fe346ccdbb62bb4178931fe4dcfb18e"
+        }
+      },
+      {
+        "event_id": 12,
+        "action_id": "ACCEPT-16",
+        "event_type": "ORDER_ACCEPTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:46:00.024105+00:00",
+        "detail": {
+          "order_id": "ORD-9d617345a07c4bffb6b91ff6500aae2c",
+          "status": "READY_TO_SETTLE"
+        }
+      },
+      {
+        "event_id": 13,
+        "action_id": "ACCEPT-16",
+        "event_type": "ORDER_SETTLED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:46:00.037105+00:00",
+        "detail": {
+          "order_id": "ORD-9d617345a07c4bffb6b91ff6500aae2c",
+          "transaction_ids": [
+            20,
+            21
+          ]
+        }
+      },
+      {
+        "event_id": 14,
+        "action_id": "ACCEPT-16",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:46:00.116122+00:00",
+        "detail": {
+          "operation": "ACCEPT"
+        }
+      },
+      {
+        "event_id": 15,
+        "action_id": "BEFORE-17",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-01",
+        "audit_utc": "2026-11-28T20:46:00.150339+00:00",
+        "detail": {
+          "fingerprint": "47d7da1f8fdd6f0385874e00d440d9d6f4e5c3b2797288bc30989eaccb18c537"
+        }
+      },
+      {
+        "event_id": 16,
+        "action_id": "BEFORE-17",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.235352+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 17,
+        "action_id": "BEFORE-17",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.331976+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 18,
+        "action_id": "QUOTE-17",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.365094+00:00",
+        "detail": {
+          "fingerprint": "d1d2b437824cea555e6a07c227bb28f002f3fb061dde077c175a33c9253bd04b"
+        }
+      },
+      {
+        "event_id": 19,
+        "action_id": "QUOTE-17",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.633131+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 20,
+        "action_id": "ACCEPT-17",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.644748+00:00",
+        "detail": {
+          "fingerprint": "0168b2e5754583b9eebd68ffe1e57cb75f5563cc79b773958ac6bfd916815072"
+        }
+      },
+      {
+        "event_id": 21,
+        "action_id": "ACCEPT-17",
+        "event_type": "ORDER_ACCEPTED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.746501+00:00",
+        "detail": {
+          "order_id": "ORD-f8bb72d512e3408280f38b65b92065ec",
+          "status": "READY_TO_SETTLE"
+        }
+      },
+      {
+        "event_id": 22,
+        "action_id": "ACCEPT-17",
+        "event_type": "ORDER_SETTLED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.758223+00:00",
+        "detail": {
+          "order_id": "ORD-f8bb72d512e3408280f38b65b92065ec",
+          "transaction_ids": [
+            22,
+            23
+          ]
+        }
+      },
+      {
+        "event_id": 23,
+        "action_id": "ACCEPT-17",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.830085+00:00",
+        "detail": {
+          "operation": "ACCEPT"
+        }
+      },
+      {
+        "event_id": 24,
+        "action_id": "BEFORE-02",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-02",
+        "audit_utc": "2026-11-28T20:46:00.860113+00:00",
+        "detail": {
+          "fingerprint": "2bbbea8d21caf84b783407c95bed69d7ed499cd22db0b8103407d7bbf5d20943"
+        }
+      },
+      {
+        "event_id": 25,
+        "action_id": "BEFORE-02",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:00.931552+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 26,
+        "action_id": "BEFORE-02",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.017791+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 27,
+        "action_id": "QUOTE-02",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.050951+00:00",
+        "detail": {
+          "fingerprint": "741aeff9bdd5b7bfdfb959daa0d1817ea06cdb1774c6ebedf39173e0aa19b91f"
+        }
+      },
+      {
+        "event_id": 28,
+        "action_id": "QUOTE-02",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.373677+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 29,
+        "action_id": "BEFORE-18",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.407310+00:00",
+        "detail": {
+          "fingerprint": "1a6856cb5c4cebe51d08a4a17a40edb1fd8725dee3e8411888fc531ef7c93c83"
+        }
+      },
+      {
+        "event_id": 30,
+        "action_id": "BEFORE-18",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.495485+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 31,
+        "action_id": "BEFORE-18",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.588696+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 32,
+        "action_id": "QUOTE-18",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.618582+00:00",
+        "detail": {
+          "fingerprint": "ca5c90fe1ec89f0bd2064ebb1170b8e309e89d6bd621504b032db33a7fab5b27"
+        }
+      },
+      {
+        "event_id": 33,
+        "action_id": "QUOTE-18",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.888046+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 34,
+        "action_id": "ACCEPT-18",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:01.902140+00:00",
+        "detail": {
+          "fingerprint": "e99872f85a585ebdcd9a9ace6cd8827ca8f5871912a90bcead6bbfb408b6d812"
+        }
+      },
+      {
+        "event_id": 35,
+        "action_id": "ACCEPT-18",
+        "event_type": "ORDER_ACCEPTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:02.037063+00:00",
+        "detail": {
+          "order_id": "ORD-7726dc307c03496faff8f7ece70105df",
+          "status": "READY_TO_SETTLE"
+        }
+      },
+      {
+        "event_id": 36,
+        "action_id": "ACCEPT-18",
+        "event_type": "ORDER_SETTLED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:02.049257+00:00",
+        "detail": {
+          "order_id": "ORD-7726dc307c03496faff8f7ece70105df",
+          "transaction_ids": [
+            24,
+            25
+          ]
+        }
+      },
+      {
+        "event_id": 37,
+        "action_id": "ACCEPT-18",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:02.123753+00:00",
+        "detail": {
+          "operation": "ACCEPT"
+        }
+      },
+      {
+        "event_id": 38,
+        "action_id": "BEFORE-03",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-03",
+        "audit_utc": "2026-11-28T20:46:02.154680+00:00",
+        "detail": {
+          "fingerprint": "eac4fd2c35cc2c80dedacd6787e8fb5121695de6a1389c526433c9eb01d3a2be"
+        }
+      },
+      {
+        "event_id": 39,
+        "action_id": "BEFORE-03",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.234912+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 40,
+        "action_id": "BEFORE-03",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.319901+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 41,
+        "action_id": "QUOTE-03",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.350383+00:00",
+        "detail": {
+          "fingerprint": "1c0d3caa82ade8da570f89e447e57312fe10a219f5ef680bc6f2aacb260f2e29"
+        }
+      },
+      {
+        "event_id": 42,
+        "action_id": "QUOTE-03",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.605199+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 43,
+        "action_id": "BEFORE-19",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.635687+00:00",
+        "detail": {
+          "fingerprint": "6dc8aaac0e8509a9e7915b33f19a850c292e12bb888d2149e3660f44579cb829"
+        }
+      },
+      {
+        "event_id": 44,
+        "action_id": "BEFORE-19",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.706524+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 45,
+        "action_id": "BEFORE-19",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.788476+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 46,
+        "action_id": "QUOTE-19",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:02.816435+00:00",
+        "detail": {
+          "fingerprint": "1671dc44a3900017ca06cb0f2995923b6b9e88b1e62b0a8f4ecc710c757e0630"
+        }
+      },
+      {
+        "event_id": 47,
+        "action_id": "QUOTE-19",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.066673+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 48,
+        "action_id": "APP-19-PURCHASE",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.078596+00:00",
+        "detail": {
+          "fingerprint": "2d43f432c3e35af7f5425aeb22630c7bcd78273c5ca38c0e67328646cbea4fb4"
+        }
+      },
+      {
+        "event_id": 49,
+        "action_id": "APP-19-PURCHASE",
+        "event_type": "APPROVAL_RECORDED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.158161+00:00",
+        "detail": {
+          "approval_id": "APR-84a55300aaef4e82b34196a138a6bdf1",
+          "approved": true
+        }
+      },
+      {
+        "event_id": 50,
+        "action_id": "APP-19-PURCHASE",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.231327+00:00",
+        "detail": {
+          "operation": "APPROVE"
+        }
+      },
+      {
+        "event_id": 51,
+        "action_id": "ACCEPT-19",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.242696+00:00",
+        "detail": {
+          "fingerprint": "80a596b805272e6f539b6295dbc89215ba2e2e8d800d838e6fd117df33fed8ed"
+        }
+      },
+      {
+        "event_id": 52,
+        "action_id": "ACCEPT-19",
+        "event_type": "ORDER_ACCEPTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.366630+00:00",
+        "detail": {
+          "order_id": "ORD-acb61cdaf5574abfb5370c62249df695",
+          "status": "AWAITING_SUPPLY"
+        }
+      },
+      {
+        "event_id": 53,
+        "action_id": "ACCEPT-19",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.442237+00:00",
+        "detail": {
+          "operation": "ACCEPT"
+        }
+      },
+      {
+        "event_id": 54,
+        "action_id": "BEFORE-04",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-04",
+        "audit_utc": "2026-11-28T20:46:03.478359+00:00",
+        "detail": {
+          "fingerprint": "590c5d963277999d4b7854094989469989e3486007e3901f923a46b077ee7327"
+        }
+      },
+      {
+        "event_id": 55,
+        "action_id": "BEFORE-04",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:03.558425+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 56,
+        "action_id": "BEFORE-04",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:03.912744+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 57,
+        "action_id": "QUOTE-04",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:03.946629+00:00",
+        "detail": {
+          "fingerprint": "c0f3c1b39da0295a4134492fe710af94c5052ca276e62f1dceb9da5df561b2fa"
+        }
+      },
+      {
+        "event_id": 58,
+        "action_id": "QUOTE-04",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.201400+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 59,
+        "action_id": "BEFORE-05",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.259155+00:00",
+        "detail": {
+          "fingerprint": "839f0282de6c72716287884a184e0dcd95e79077547f5d196599898b3921fede"
+        }
+      },
+      {
+        "event_id": 60,
+        "action_id": "BEFORE-05",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.392095+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 61,
+        "action_id": "BEFORE-05",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.523340+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 62,
+        "action_id": "QUOTE-05",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.556863+00:00",
+        "detail": {
+          "fingerprint": "6fba5db47a540ee01c21f89ef67dd2d31a846f33d66971c914ebd5bb90277053"
+        }
+      },
+      {
+        "event_id": 63,
+        "action_id": "QUOTE-05",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.851043+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 64,
+        "action_id": "BEFORE-20",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.883694+00:00",
+        "detail": {
+          "fingerprint": "43d9b416d9f475e962f53c9e2ac6615d2814aed8d2a2799656b795a17a08a9c0"
+        }
+      },
+      {
+        "event_id": 65,
+        "action_id": "BEFORE-20",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:04.964039+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 66,
+        "action_id": "BEFORE-20",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.055201+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 67,
+        "action_id": "QUOTE-20",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.086772+00:00",
+        "detail": {
+          "fingerprint": "fecb50ec141c61a8abd81553c308faa7fbe13c62c8cfb3cb142209d5148fa9e6"
+        }
+      },
+      {
+        "event_id": 68,
+        "action_id": "QUOTE-20",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.359640+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 69,
+        "action_id": "APP-20-PURCHASE",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.368526+00:00",
+        "detail": {
+          "fingerprint": "25244b50bc4becac9bbcf6a9219d26da11844b44dcb416e18f7dd96499e2de20"
+        }
+      },
+      {
+        "event_id": 70,
+        "action_id": "APP-20-PURCHASE",
+        "event_type": "APPROVAL_RECORDED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.451184+00:00",
+        "detail": {
+          "approval_id": "APR-1872ca27a1ce4edbbe345991ba09ace8",
+          "approved": true
+        }
+      },
+      {
+        "event_id": 71,
+        "action_id": "APP-20-PURCHASE",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.523285+00:00",
+        "detail": {
+          "operation": "APPROVE"
+        }
+      },
+      {
+        "event_id": 72,
+        "action_id": "ACCEPT-20",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.533388+00:00",
+        "detail": {
+          "fingerprint": "4bbdf0bf1cdf10de9bdff95716c77d1bff0adcc7654c376569735f4f73807cd5"
+        }
+      },
+      {
+        "event_id": 73,
+        "action_id": "ACCEPT-20",
+        "event_type": "ORDER_ACCEPTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.640391+00:00",
+        "detail": {
+          "order_id": "ORD-ea151ce487f14a8f9a21b48a673f753c",
+          "status": "AWAITING_SUPPLY"
+        }
+      },
+      {
+        "event_id": 74,
+        "action_id": "ACCEPT-20",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.714216+00:00",
+        "detail": {
+          "operation": "ACCEPT"
+        }
+      },
+      {
+        "event_id": 75,
+        "action_id": "BEFORE-06",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-05",
+        "audit_utc": "2026-11-28T20:46:05.745331+00:00",
+        "detail": {
+          "fingerprint": "be8048f51ae775eede59b94aa98220208531c4e436f1240af67136da5c2f4867"
+        }
+      },
+      {
+        "event_id": 76,
+        "action_id": "BEFORE-06",
+        "event_type": "ORDER_SETTLED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:05.841364+00:00",
+        "detail": {
+          "order_id": "ORD-ea151ce487f14a8f9a21b48a673f753c",
+          "transaction_ids": [
+            26,
+            27
+          ]
+        }
+      },
+      {
+        "event_id": 77,
+        "action_id": "BEFORE-06",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:05.841637+00:00",
+        "detail": {
+          "settled_orders": [
+            "ORD-ea151ce487f14a8f9a21b48a673f753c"
+          ]
+        }
+      },
+      {
+        "event_id": 78,
+        "action_id": "BEFORE-06",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:05.940131+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 79,
+        "action_id": "QUOTE-06",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:05.971665+00:00",
+        "detail": {
+          "fingerprint": "75eff0366a1cdace53dd36b3289e232e4447f9843a8b24d5c61fe81b3c15a879"
+        }
+      },
+      {
+        "event_id": 80,
+        "action_id": "QUOTE-06",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:06.226835+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 81,
+        "action_id": "BEFORE-07",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-06",
+        "audit_utc": "2026-11-28T20:46:06.258640+00:00",
+        "detail": {
+          "fingerprint": "a1c0b474ecb95e137c2083e10b3ca0cf4c0dc65f2abfbe03bd2e4e4319244679"
+        }
+      },
+      {
+        "event_id": 82,
+        "action_id": "BEFORE-07",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.346803+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 83,
+        "action_id": "BEFORE-07",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.427736+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 84,
+        "action_id": "QUOTE-07",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.456758+00:00",
+        "detail": {
+          "fingerprint": "7ea2be1edb0e69b48a02770d1a5dc58949fab70b02f2fc801d0d573bd6b174a4"
+        }
+      },
+      {
+        "event_id": 85,
+        "action_id": "QUOTE-07",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.719533+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 86,
+        "action_id": "BEFORE-08",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.749046+00:00",
+        "detail": {
+          "fingerprint": "b419a1e8cc7e92a38e37cb2f3eb42bb6ac315c21e25db96d0ff1c7e9eaa41964"
+        }
+      },
+      {
+        "event_id": 87,
+        "action_id": "BEFORE-08",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.826057+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 88,
+        "action_id": "BEFORE-08",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.914799+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 89,
+        "action_id": "QUOTE-08",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:06.944743+00:00",
+        "detail": {
+          "fingerprint": "b8a3c1d2312f4483d3fbe068048c08baca792f4e9a57f8bf53815094c66b73df"
+        }
+      },
+      {
+        "event_id": 90,
+        "action_id": "QUOTE-08",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.176305+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 91,
+        "action_id": "BEFORE-09",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.210565+00:00",
+        "detail": {
+          "fingerprint": "a0900da9bf154fa229ce0fd5ffadea6162a99249a32d4d3262281c988ea5d558"
+        }
+      },
+      {
+        "event_id": 92,
+        "action_id": "BEFORE-09",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.296378+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 93,
+        "action_id": "BEFORE-09",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.402052+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 94,
+        "action_id": "QUOTE-09",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.434513+00:00",
+        "detail": {
+          "fingerprint": "979dda2f614ea556f4605a3428c3ca25c1c792fa5592beddd0d6529d3ff2417a"
+        }
+      },
+      {
+        "event_id": 95,
+        "action_id": "QUOTE-09",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.709208+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 96,
+        "action_id": "BEFORE-11",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-07",
+        "audit_utc": "2026-11-28T20:46:07.744643+00:00",
+        "detail": {
+          "fingerprint": "50fa081c84e21588f2d4fff221de9c87db6f97b699005d1b40690ee8e80b8dc2"
+        }
+      },
+      {
+        "event_id": 97,
+        "action_id": "BEFORE-11",
+        "event_type": "ORDER_SETTLED",
+        "business_date": "2025-04-08",
+        "audit_utc": "2026-11-28T20:46:07.852633+00:00",
+        "detail": {
+          "order_id": "ORD-acb61cdaf5574abfb5370c62249df695",
+          "transaction_ids": [
+            28,
+            29
+          ]
+        }
+      },
+      {
+        "event_id": 98,
+        "action_id": "BEFORE-11",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-16",
+        "audit_utc": "2026-11-28T20:46:07.852726+00:00",
+        "detail": {
+          "settled_orders": [
+            "ORD-acb61cdaf5574abfb5370c62249df695"
+          ]
+        }
+      },
+      {
+        "event_id": 99,
+        "action_id": "BEFORE-11",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-16",
+        "audit_utc": "2026-11-28T20:46:07.972580+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 100,
+        "action_id": "QUOTE-11",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-16",
+        "audit_utc": "2026-11-28T20:46:08.007054+00:00",
+        "detail": {
+          "fingerprint": "3d052746a1084d2fee3d258db415ab630d1505b6fda71ddc75978365815b7437"
+        }
+      },
+      {
+        "event_id": 101,
+        "action_id": "QUOTE-11",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-16",
+        "audit_utc": "2026-11-28T20:46:08.282335+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 102,
+        "action_id": "BEFORE-10",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-16",
+        "audit_utc": "2026-11-28T20:46:08.340965+00:00",
+        "detail": {
+          "fingerprint": "40625aa79493cb7b6aaf363740392b8f213e2292fa93757d463639f843b1f31b"
+        }
+      },
+      {
+        "event_id": 103,
+        "action_id": "BEFORE-10",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:08.452549+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 104,
+        "action_id": "BEFORE-10",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:08.554460+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 105,
+        "action_id": "QUOTE-10",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:08.594583+00:00",
+        "detail": {
+          "fingerprint": "71a8bc69ed5789c3f81138029581ff43dd0e6c9f0e364db9653508ca446b70ae"
+        }
+      },
+      {
+        "event_id": 106,
+        "action_id": "QUOTE-10",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:08.890116+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 107,
+        "action_id": "BEFORE-12",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:08.929995+00:00",
+        "detail": {
+          "fingerprint": "313efe4f92c52e31a35d89aa7f454a5c39484b5107efc9264f3c801454dc1bc3"
+        }
+      },
+      {
+        "event_id": 108,
+        "action_id": "BEFORE-12",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:09.044769+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 109,
+        "action_id": "BEFORE-12",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:09.147297+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 110,
+        "action_id": "QUOTE-12",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:09.185192+00:00",
+        "detail": {
+          "fingerprint": "0a4d19a3119acbaad6d5e13f1204290b19d9d2e627c8fd68b1315aa05a8a7a94"
+        }
+      },
+      {
+        "event_id": 111,
+        "action_id": "QUOTE-12",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:09.662630+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 112,
+        "action_id": "BEFORE-13",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-17",
+        "audit_utc": "2026-11-28T20:46:09.693578+00:00",
+        "detail": {
+          "fingerprint": "df9a0d5a6178064d2c9a98ca847dd9486a1fdb69acc9343f4c4c3b76aef410ae"
+        }
+      },
+      {
+        "event_id": 113,
+        "action_id": "BEFORE-13",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-18",
+        "audit_utc": "2026-11-28T20:46:09.761752+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 114,
+        "action_id": "BEFORE-13",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-18",
+        "audit_utc": "2026-11-28T20:46:09.849124+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 115,
+        "action_id": "QUOTE-13",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-18",
+        "audit_utc": "2026-11-28T20:46:09.876194+00:00",
+        "detail": {
+          "fingerprint": "e8fbaa64fb4afeede3263e45773c89724e58e3da953c2e78b2a734441c5c8849"
+        }
+      },
+      {
+        "event_id": 116,
+        "action_id": "QUOTE-13",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-18",
+        "audit_utc": "2026-11-28T20:46:10.102961+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 117,
+        "action_id": "BEFORE-14",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-18",
+        "audit_utc": "2026-11-28T20:46:10.135332+00:00",
+        "detail": {
+          "fingerprint": "e3b9affa3c9aca02fbd33b0f54d13059340f6d0f57414faa7be818edba312216"
+        }
+      },
+      {
+        "event_id": 118,
+        "action_id": "BEFORE-14",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-19",
+        "audit_utc": "2026-11-28T20:46:10.205223+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 119,
+        "action_id": "BEFORE-14",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-19",
+        "audit_utc": "2026-11-28T20:46:10.297461+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 120,
+        "action_id": "QUOTE-14",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-19",
+        "audit_utc": "2026-11-28T20:46:10.328748+00:00",
+        "detail": {
+          "fingerprint": "d0ae8dbaeecb0e59a12734afe51ed8466e5b860099c3e50c15f0d84b6274cfa4"
+        }
+      },
+      {
+        "event_id": 121,
+        "action_id": "QUOTE-14",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-19",
+        "audit_utc": "2026-11-28T20:46:10.569223+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 122,
+        "action_id": "BEFORE-15",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-19",
+        "audit_utc": "2026-11-28T20:46:10.604578+00:00",
+        "detail": {
+          "fingerprint": "ac60e48d4aa2044bd6c504b504e947bc5902a765c21277606726bb882dfd02da"
+        }
+      },
+      {
+        "event_id": 123,
+        "action_id": "BEFORE-15",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:10.701863+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 124,
+        "action_id": "BEFORE-15",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:10.810317+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 125,
+        "action_id": "QUOTE-15",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:10.842838+00:00",
+        "detail": {
+          "fingerprint": "edc7db1b53b23fe5b30e6a951ff45b173a7cb4945533a058577142ae79f00e78"
+        }
+      },
+      {
+        "event_id": 126,
+        "action_id": "QUOTE-15",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.077923+00:00",
+        "detail": {
+          "operation": "QUOTE"
+        }
+      },
+      {
+        "event_id": 127,
+        "action_id": "FINAL-ADVANCE",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.137488+00:00",
+        "detail": {
+          "fingerprint": "65d6ab5413e7dd77ea3a9a085819a99a7eecc78f2af47ed88c3c52bb9cb15711"
+        }
+      },
+      {
+        "event_id": 128,
+        "action_id": "FINAL-ADVANCE",
+        "event_type": "CLOCK_ADVANCED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.222194+00:00",
+        "detail": {
+          "settled_orders": []
+        }
+      },
+      {
+        "event_id": 129,
+        "action_id": "FINAL-ADVANCE",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.340466+00:00",
+        "detail": {
+          "operation": "ADVANCE"
+        }
+      },
+      {
+        "event_id": 130,
+        "action_id": "FINAL-STATUS-16",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.415852+00:00",
+        "detail": {
+          "fingerprint": "ff949fe0f68c6df4f849ac6414f5fbfb82e6d8a063103244ab5da838db95d2d8"
+        }
+      },
+      {
+        "event_id": 131,
+        "action_id": "FINAL-STATUS-16",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.570930+00:00",
+        "detail": {
+          "operation": "STATUS"
+        }
+      },
+      {
+        "event_id": 132,
+        "action_id": "FINAL-STATUS-17",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.589344+00:00",
+        "detail": {
+          "fingerprint": "8a136a523ed76967aee7bb16e0ffabe67c64bcdbd277343239f60325f2e1a3fd"
+        }
+      },
+      {
+        "event_id": 133,
+        "action_id": "FINAL-STATUS-17",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.740550+00:00",
+        "detail": {
+          "operation": "STATUS"
+        }
+      },
+      {
+        "event_id": 134,
+        "action_id": "FINAL-STATUS-18",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.765028+00:00",
+        "detail": {
+          "fingerprint": "f660197f2710bce76470b3063deafb7ffe42c8f82f06b680c119a8b6344c9ff6"
+        }
+      },
+      {
+        "event_id": 135,
+        "action_id": "FINAL-STATUS-18",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.918560+00:00",
+        "detail": {
+          "operation": "STATUS"
+        }
+      },
+      {
+        "event_id": 136,
+        "action_id": "FINAL-STATUS-19",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:11.934658+00:00",
+        "detail": {
+          "fingerprint": "325827ed902874a3601f27f439e57c724bd8ca2a8dd5330b99e3ff8c663e469a"
+        }
+      },
+      {
+        "event_id": 137,
+        "action_id": "FINAL-STATUS-19",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:12.082981+00:00",
+        "detail": {
+          "operation": "STATUS"
+        }
+      },
+      {
+        "event_id": 138,
+        "action_id": "FINAL-STATUS-20",
+        "event_type": "WORKFLOW_STARTED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:12.099208+00:00",
+        "detail": {
+          "fingerprint": "f049d6e1f47d5d34bd6880908ee1c6aaf218125aaf55dbf6615f896f9b7fd337"
+        }
+      },
+      {
+        "event_id": 139,
+        "action_id": "FINAL-STATUS-20",
+        "event_type": "WORKFLOW_COMPLETED",
+        "business_date": "2025-04-20",
+        "audit_utc": "2026-11-28T20:46:12.250447+00:00",
+        "detail": {
+          "operation": "STATUS"
+        }
+      }
+    ],
+    "receipt_counts": {
+      "FULFILLMENT_ACCEPT": 5,
+      "FULFILLMENT_ADVANCE": 21,
+      "FULFILLMENT_APPROVAL": 2,
+      "FULFILLMENT_WORKFLOW": 458,
+      "HELPER_BATCH": 5
+    },
+    "checks": {
+      "integrity": "ok",
+      "foreign_key_violations": 0
+    }
+  }
+}

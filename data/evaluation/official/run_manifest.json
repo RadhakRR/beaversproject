@@ -1,0 +1,143 @@
+{
+  "run_id": "submission-official-v1-0",
+  "dataset_kind": "OFFICIAL_20",
+  "execution_status": "COMPLETED",
+  "source_sha256": "a26c58045e1fa947e582bb850359f80a7baa5eeb4f6ecb092b7e413ad33a193d",
+  "source_rows": 20,
+  "source_filename": "quote_requests_sample.csv",
+  "decision_policy": {
+    "version": "EVALUATION-DECISIONS-V1",
+    "authority": "Scripted simulation authorized by the evaluation invocation; not a real human or assessor approval",
+    "acceptance": "Accept complete, executable, all-or-nothing quoted requests only",
+    "approvals": "Approve each required scope only for the exact executable full plan after service validation",
+    "supply": "Explicitly advance due events before every valid request; finally advance all remaining accepted commitments",
+    "partial_scope": "Never consent to partial fulfillment",
+    "clarification": "Record unresolved products, attributes, units or quantities; never invent customer replies",
+    "retries": "One exact retry after a typed workflow failure that may follow a committed business action",
+    "pricing": "Existing PRICING-V1-PROPOSED, unchanged"
+  },
+  "pricing_policy": {
+    "version": "PRICING-V1-PROPOSED",
+    "markup": "1.25",
+    "discounts": [
+      [
+        0,
+        "0.00"
+      ],
+      [
+        500,
+        "0.05"
+      ],
+      [
+        1000,
+        "0.10"
+      ]
+    ],
+    "validity_days": 14,
+    "rounding": "ROUND_HALF_UP"
+  },
+  "execution_mode": "OFFLINE_DETERMINISTIC",
+  "model_identifier": "offline-fulfillment-v1",
+  "paid_calls": false,
+  "started_at_utc": "2026-11-28T20:45:44.604075+00:00",
+  "implementation_sha256": {
+    "src/beavers_choice/evaluation/fulfillment.py": "54b7eafb59941ca6d3b2da4982fb6d33a059eba25e24602faeddea82e88bff5b",
+    "src/beavers_choice/domain/models/fulfillment_evaluation.py": "b0e1cfc1ceac45aa0a74b98572db47b422c1a8a87af1fe308378199bd8fc7d3d",
+    "src/beavers_choice/persistence/repositories/fulfillment_evaluation.py": "3a25434b73d984089b272e468471d125fa415a51d75e4ce6b48d2e1110cfa64c",
+    "src/beavers_choice/domain/services/request_lines.py": "ee701a2fa044578af1a9dba3f94d21d8439a61bc87ddfee89654caec21cb5db1",
+    "src/beavers_choice/domain/services/quotations.py": "f9e6943d7d22ffc314ecfb45525c7eba6b85af19f85472da015314857cfb82d8",
+    "src/beavers_choice/domain/services/settlement.py": "0eefa83a7863ae373a65c014ef1d37f871af4e6850389ac1774558fe0481bc61",
+    "src/beavers_choice/workflow/fulfillment.py": "80396c135ba8f0680a0e84e68c1635af548b32caeddbb4b8d8c30d66aebb8ed9",
+    "src/beavers_choice/agents/fulfillment/runtime.py": "b6b31ab7faf1ffc2189f40b26e635f99dae64e3a831c5045e68f0b7ae5c14c24",
+    "src/beavers_choice/persistence/repositories/helper_operations.py": "4a18cd872e71a132616396c69619a1a0cb805034af44dee80a75553cbf0657cf",
+    "src/beavers_choice/persistence/repositories/settlement.py": "7f5831dcc4cff8f34de67eb2939e9ab84eda1eb6c17aa40e90f992c7553cb68d",
+    "src/beavers_choice/persistence/repositories/quotations.py": "c79fa912abf6f6cf2dfeabaf7486299a87c5e244d459ba605990e9da2dba1d62",
+    "src/beavers_choice/llm/offline_fulfillment.py": "de819d28a7dc5065019eefa5ee2e9f602f8b791bc7a677aebfe03a3c013214bf",
+    "src/beavers_choice/workflow/fulfillment_entry.py": "7f4657e7958672005348ac99b26a073f1a3b57f07c8af5ecf7e6f7beedecef99",
+    "src/beavers_choice/domain/models/quotations.py": "192aa13f6974849b56720b73ca01b84a451addb98e0aee44182eeb1a24bc251c",
+    "src/beavers_choice/domain/models/settlement.py": "5b400f5baf8ebc74712d733a4faf9f0cb1c972ed69aeab1a880c94d3cfc8cfc9",
+    "scripts/evaluate_fulfillment.py": "34bde884647b3ed7bf0d391de985940d82775d936851cbfd2098633d8b30331a"
+  },
+  "installed_versions": {
+    "smolagents": "1.22.0",
+    "pydantic": "2.11.10",
+    "pandas": "3.1.1",
+    "numpy": "2.4.6",
+    "SQLAlchemy": "2.0.58"
+  },
+  "initialization": {
+    "status": "CREATED",
+    "schema_version": 1,
+    "seed": 137,
+    "store_id": "18ba563821d9475c8213baadcd3fe680",
+    "initialized_at": "2026-11-28T20:45:45.927311+00:00",
+    "initial_date": "2025-01-01",
+    "initial_funding": "50000.00",
+    "initial_inventory_value": "4940.30",
+    "initial_cash_balance": "45059.70",
+    "catalog_items": 46,
+    "stocked_items": 18,
+    "historical_requests": 100,
+    "historical_quotes": 100,
+    "historical_unpriced_quotes": 5,
+    "evaluation_requests": 20,
+    "sources": [
+      {
+        "filename": "project_starter.py",
+        "sha256": "433f4917483243765c72486e67758dd2da5a8f3e0bc873cbef4933ab56792541",
+        "bytes": 28491,
+        "rows": null
+      },
+      {
+        "filename": "quote_requests.csv",
+        "sha256": "cd0521fdcc6b3b068d0782be15d03295a6458333dce56bcc7c8abbe03b5e28f1",
+        "bytes": 30684,
+        "rows": 100
+      },
+      {
+        "filename": "quotes.csv",
+        "sha256": "1ea6299c0bbb9c51da10198f8ebbe6379c36b2c45b3732f030d174a888339b38",
+        "bytes": 57510,
+        "rows": 100
+      },
+      {
+        "filename": "quote_requests_sample.csv",
+        "sha256": "a26c58045e1fa947e582bb850359f80a7baa5eeb4f6ecb092b7e413ad33a193d",
+        "bytes": 5825,
+        "rows": 20
+      }
+    ],
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "table_rows": {
+      "inventory": 18,
+      "transactions": 19,
+      "quotes": 100,
+      "quote_requests": 100,
+      "source_manifest": 1
+    },
+    "warnings": [
+      "Historical -1 amounts are unavailable-price sentinels, not quotation prices."
+    ]
+  },
+  "starter_source_hashes_after": {
+    "project_starter.py": "433f4917483243765c72486e67758dd2da5a8f3e0bc873cbef4933ab56792541",
+    "quote_requests.csv": "cd0521fdcc6b3b068d0782be15d03295a6458333dce56bcc7c8abbe03b5e28f1",
+    "quotes.csv": "1ea6299c0bbb9c51da10198f8ebbe6379c36b2c45b3732f030d174a888339b38",
+    "quote_requests_sample.csv": "a26c58045e1fa947e582bb850359f80a7baa5eeb4f6ecb092b7e413ad33a193d"
+  },
+  "assessment_status": "NOT_MET",
+  "completed_at_utc": "2026-11-28T20:45:57.419814+00:00",
+  "final_settlement_date": "2025-04-17",
+  "artifact_sha256": {
+    "decisions.json": "fcfba2bd40829289c244b61d57b3a4cf29b937116130c4a8767f21cf80aa8928",
+    "feasibility.json": "8cde088523c4c76fb2135ef3b4cd285027dc2008fcb5e0f7c6533d8c8c5c3847",
+    "financial_report.json": "0ff02b11c672ea5ede892471eb09eaddfab1bec3b610bab96aa7b13db60857da",
+    "ledger-evidence.json": "9d2a82c5b97dc49adc56dc8823d2b96e5be6fc928614e54297a6b13e55305c72",
+    "results.json": "365f3676c95456690de861f38ecf9c2b11d1da5f8bef58cbceb95150bb5454dd",
+    "source_snapshot.csv": "a26c58045e1fa947e582bb850359f80a7baa5eeb4f6ecb092b7e413ad33a193d",
+    "summary.json": "b3647ee288dae4bb99da5a1ed55b38f727a5e52e907dd294b15d7b4d7ac7c62a",
+    "test_results.csv": "ed2f141eed9e142b8975e768664e5222aeee4a3d54dc4ae5e3a52504ade8387b",
+    "workflow_results.jsonl": "d87957bc77d40236a6d765451060a84a247dff0b32f0830ce56f2fd915cb8446"
+  }
+}

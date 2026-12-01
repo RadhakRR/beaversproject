@@ -1,0 +1,2032 @@
+{
+  "step": 7,
+  "status": "PASSED",
+  "mode": "offline",
+  "model": "offline-fulfillment-v1",
+  "paid_calls": false,
+  "scope": "Synthetic five-agent text proof; not official twenty-request evaluation",
+  "commands": [
+    {
+      "action_id": "QUOTE-1",
+      "operation": "QUOTE",
+      "response": {
+        "request_id": "FIXTURE-1",
+        "outcome": "AWAITING_ACCEPTANCE",
+        "message": "SIMULATION ONLY. AWAITING_ACCEPTANCE. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.. Total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-01",
+            "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+            "reason_codes": [
+              "AVAILABLE_AT_ASSESSMENT"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-01-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45059.70",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45059.70",
+        "inventory_value": "4940.30",
+        "total_assets": "50000.00",
+        "ledger_version": 19,
+        "completed_orders": 0,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "ACCEPT-1",
+      "operation": "ACCEPT",
+      "response": {
+        "request_id": "FIXTURE-1",
+        "outcome": "COMPLETED_SIMULATED",
+        "message": "SIMULATION ONLY. COMPLETED_SIMULATED. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.. Accepted total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "COMPLETED_SIMULATED",
+            "availability": "2025-04-01",
+            "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+            "reason_codes": [
+              "SIMULATED_SETTLEMENT_COMPLETE"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "commit_authorized_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "commit_authorized_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report",
+            "get_cash_balance",
+            "create_transaction",
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45060.33",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45060.33",
+        "inventory_value": "4939.80",
+        "total_assets": "50000.13",
+        "ledger_version": 20,
+        "completed_orders": 1,
+        "partial_orders": 0
+      },
+      "transaction_ids": [
+        20
+      ]
+    },
+    {
+      "action_id": "QUOTE-2",
+      "operation": "QUOTE",
+      "response": {
+        "request_id": "FIXTURE-2",
+        "outcome": "AWAITING_ACCEPTANCE",
+        "message": "SIMULATION ONLY. AWAITING_ACCEPTANCE. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.. Total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-01",
+            "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+            "reason_codes": [
+              "AVAILABLE_AT_ASSESSMENT"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45060.33",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45060.33",
+        "inventory_value": "4939.80",
+        "total_assets": "50000.13",
+        "ledger_version": 20,
+        "completed_orders": 1,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "ACCEPT-2",
+      "operation": "ACCEPT",
+      "response": {
+        "request_id": "FIXTURE-2",
+        "outcome": "COMPLETED_SIMULATED",
+        "message": "SIMULATION ONLY. COMPLETED_SIMULATED. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.. Accepted total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "COMPLETED_SIMULATED",
+            "availability": "2025-04-01",
+            "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+            "reason_codes": [
+              "SIMULATED_SETTLEMENT_COMPLETE"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "commit_authorized_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "commit_authorized_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report",
+            "get_cash_balance",
+            "create_transaction",
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45060.96",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45060.96",
+        "inventory_value": "4939.30",
+        "total_assets": "50000.26",
+        "ledger_version": 21,
+        "completed_orders": 2,
+        "partial_orders": 0
+      },
+      "transaction_ids": [
+        21
+      ]
+    },
+    {
+      "action_id": "QUOTE-3",
+      "operation": "QUOTE",
+      "response": {
+        "request_id": "FIXTURE-3",
+        "outcome": "AWAITING_ACCEPTANCE",
+        "message": "SIMULATION ONLY. AWAITING_ACCEPTANCE. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, QUOTABLE, estimated availability 2025-04-01. Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.. Total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-01",
+            "explanation": "Available at the assessment date 2025-04-01; a quote does not reserve stock or accept an order.",
+            "reason_codes": [
+              "AVAILABLE_AT_ASSESSMENT"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45060.96",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45060.96",
+        "inventory_value": "4939.30",
+        "total_assets": "50000.26",
+        "ledger_version": 21,
+        "completed_orders": 2,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "ACCEPT-3",
+      "operation": "ACCEPT",
+      "response": {
+        "request_id": "FIXTURE-3",
+        "outcome": "COMPLETED_SIMULATED",
+        "message": "SIMULATION ONLY. COMPLETED_SIMULATED. A4 paper: 10 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 0.63, COMPLETED_SIMULATED, estimated availability 2025-04-01. This selected line has settled in the simulation; no physical delivery is confirmed.. Accepted total: 0.63 simulated dollars. Requested deadline: 2025-04-15. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 10,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "0.63",
+            "outcome": "COMPLETED_SIMULATED",
+            "availability": "2025-04-01",
+            "explanation": "This selected line has settled in the simulation; no physical delivery is confirmed.",
+            "reason_codes": [
+              "SIMULATED_SETTLEMENT_COMPLETE"
+            ]
+          }
+        ],
+        "total": "0.63",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "commit_authorized_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "commit_authorized_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report",
+            "get_cash_balance",
+            "create_transaction",
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45061.59",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45061.59",
+        "inventory_value": "4938.80",
+        "total_assets": "50000.39",
+        "ledger_version": 22,
+        "completed_orders": 3,
+        "partial_orders": 0
+      },
+      "transaction_ids": [
+        22
+      ]
+    },
+    {
+      "action_id": "QUOTE-4",
+      "operation": "QUOTE",
+      "response": {
+        "request_id": "FIXTURE-4",
+        "outcome": "AWAITING_APPROVAL",
+        "message": "SIMULATION ONLY. AWAITING_APPROVAL. A4 paper: 400 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 25.00, QUOTABLE, estimated availability 2025-04-05. Additional supply is required; estimated availability is 2025-04-05. Separate approval and receipt are required before any sale settles.. Total: 25.00 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 400,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "25.00",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-05",
+            "explanation": "Additional supply is required; estimated availability is 2025-04-05. Separate approval and receipt are required before any sale settles.",
+            "reason_codes": [
+              "SUPPLY_REVIEW_REQUIRED"
+            ]
+          }
+        ],
+        "total": "25.00",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_supplier_delivery_date"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [
+            "get_stock_level"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [
+            "get_supplier_delivery_date"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_supplier_delivery_date",
+            "search_quote_history"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_supplier_delivery_date"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45061.59",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45061.59",
+        "inventory_value": "4938.80",
+        "total_assets": "50000.39",
+        "ledger_version": 22,
+        "completed_orders": 3,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "APP-PURCHASE",
+      "operation": "APPROVE",
+      "response": {
+        "request_id": "FIXTURE-4",
+        "outcome": "AWAITING_APPROVAL",
+        "message": "SIMULATION ONLY. AWAITING_APPROVAL. A4 paper: 400 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 25.00, QUOTABLE, estimated availability 2025-04-05. Additional supply is required; estimated availability is 2025-04-05. Separate approval and receipt are required before any sale settles.. Total: 25.00 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. The separate approval was recorded; customer acceptance is still required. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 400,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "25.00",
+            "outcome": "QUOTABLE",
+            "availability": "2025-04-05",
+            "explanation": "Additional supply is required; estimated availability is 2025-04-05. Separate approval and receipt are required before any sale settles.",
+            "reason_codes": [
+              "SUPPLY_REVIEW_REQUIRED"
+            ]
+          }
+        ],
+        "total": "25.00",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [
+          "APPROVAL_RECORDED"
+        ],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "record_plan_approval",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "record_plan_approval",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_supplier_delivery_date"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45061.59",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45061.59",
+        "inventory_value": "4938.80",
+        "total_assets": "50000.39",
+        "ledger_version": 22,
+        "completed_orders": 3,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "ACCEPT-4",
+      "operation": "ACCEPT",
+      "response": {
+        "request_id": "FIXTURE-4",
+        "outcome": "AWAITING_SUPPLY",
+        "message": "SIMULATION ONLY. AWAITING_SUPPLY. A4 paper: 400 sheets, unit price 0.0625, 0.00% discount; published quantity tier, line total 25.00, AWAITING_SUPPLY, estimated availability 2025-04-05. Accepted and awaiting estimated supply on 2025-04-05; no sale has settled and no physical delivery is confirmed.. Accepted total: 25.00 simulated dollars. Requested deadline: 2025-04-15. Awaiting simulated supply; no sale has settled. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "A4 paper",
+            "catalog_item": "A4 paper",
+            "quantity": 400,
+            "unit": "sheets",
+            "unit_price": "0.0625",
+            "discount_reason": "0.00% discount; published quantity tier",
+            "line_total": "25.00",
+            "outcome": "AWAITING_SUPPLY",
+            "availability": "2025-04-05",
+            "explanation": "Accepted and awaiting estimated supply on 2025-04-05; no sale has settled and no physical delivery is confirmed.",
+            "reason_codes": [
+              "SUPPLY_PENDING"
+            ]
+          }
+        ],
+        "total": "25.00",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "commit_authorized_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "commit_authorized_settlement",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_supplier_delivery_date",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45061.59",
+        "encumbered_cash": "7.90",
+        "spendable_cash": "45053.69",
+        "inventory_value": "4938.80",
+        "total_assets": "50000.39",
+        "ledger_version": 22,
+        "completed_orders": 3,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "QUOTE-5",
+      "operation": "QUOTE",
+      "response": {
+        "request_id": "FIXTURE-5",
+        "outcome": "DECLINED",
+        "message": "SIMULATION ONLY. DECLINED. balloons: 100 balloons, unit price unavailable, Not priced, line total unavailable, UNSUPPORTED, estimated availability unconfirmed. This item is not identified in the supported catalog. Confirm the product name or choose a supported alternative.. Priced subtotal; incomplete request: 0.00 simulated dollars. Requested deadline: 2025-04-15. Quote valid through 2025-04-15; no sale or reservation is implied. There is no complete-order offer; priced lines are informational and no partial order is accepted automatically. Freight, taxes, duties and FX are excluded. No physical shipment or real payment is claimed.",
+        "public_lines": [
+          {
+            "line_id": "LINE-1",
+            "description": "balloons",
+            "catalog_item": null,
+            "quantity": 100,
+            "unit": "balloons",
+            "unit_price": null,
+            "discount_reason": "Not priced",
+            "line_total": null,
+            "outcome": "UNSUPPORTED",
+            "availability": null,
+            "explanation": "This item is not identified in the supported catalog. Confirm the product name or choose a supported alternative.",
+            "reason_codes": [
+              "PRODUCT_NOT_SUPPORTED"
+            ]
+          }
+        ],
+        "total": "0.00",
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [
+          "PRODUCT_OR_UNIT_CLARIFICATION_REQUIRED",
+          "REQUEST_CANNOT_BE_MET_UNDER_CURRENT_CONSTRAINTS"
+        ],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_names": [
+            "assess_request_inventory",
+            "inspect_inventory",
+            "inspect_item_stock",
+            "estimate_replenishment"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "quotation",
+          "tool_names": [
+            "retrieve_quote_context",
+            "calculate_quote"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "stage_settlement",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_inventory",
+            "delegate_quotation",
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 5,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "assess_request_inventory",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_inventory",
+          "helper_names": [
+            "get_all_inventory"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "inspect_item_stock",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "inventory_supply",
+          "tool_name": "estimate_replenishment",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "retrieve_quote_context",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "quotation",
+          "tool_name": "calculate_quote",
+          "helper_names": [
+            "get_all_inventory",
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "stage_settlement",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-01T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45061.59",
+        "encumbered_cash": "7.90",
+        "spendable_cash": "45053.69",
+        "inventory_value": "4938.80",
+        "total_assets": "50000.39",
+        "ledger_version": 22,
+        "completed_orders": 3,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    },
+    {
+      "action_id": "ADVANCE-APR5",
+      "operation": "ADVANCE",
+      "response": {
+        "request_id": "OPERATIONS",
+        "outcome": "RECEIVED",
+        "message": "The simulated operational command was processed. No physical shipment or real payment is claimed.",
+        "public_lines": [],
+        "total": null,
+        "currency": "SIMULATED_DOLLAR",
+        "reasons": [],
+        "simulation_only": true
+      },
+      "agent_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_names": [
+            "inspect_cash",
+            "advance_supply",
+            "reconcile_finances"
+          ],
+          "model_calls": 4,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "communication",
+          "tool_names": [
+            "render_public_response"
+          ],
+          "model_calls": 2,
+          "success": true,
+          "error_code": null
+        },
+        {
+          "agent_id": "orchestrator",
+          "tool_names": [
+            "delegate_sales_finance",
+            "delegate_communication"
+          ],
+          "model_calls": 3,
+          "success": true,
+          "error_code": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "inspect_cash",
+          "helper_names": [
+            "get_cash_balance"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "advance_supply",
+          "helper_names": [
+            "get_cash_balance",
+            "create_transaction",
+            "create_transaction",
+            "get_cash_balance",
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "sales_finance",
+          "tool_name": "reconcile_finances",
+          "helper_names": [
+            "get_cash_balance",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "get_stock_level",
+            "generate_financial_report"
+          ],
+          "checkpoint_reused": false,
+          "success": true
+        },
+        {
+          "agent_id": "communication",
+          "tool_name": "render_public_response",
+          "helper_names": [],
+          "checkpoint_reused": false,
+          "success": true
+        }
+      ],
+      "financial": {
+        "as_of": "2025-04-05T23:59:59.999999",
+        "currency": "SIMULATED_DOLLAR",
+        "cash_balance": "45078.69",
+        "encumbered_cash": "0.00",
+        "spendable_cash": "45078.69",
+        "inventory_value": "4926.70",
+        "total_assets": "50005.39",
+        "ledger_version": 24,
+        "completed_orders": 4,
+        "partial_orders": 0
+      },
+      "transaction_ids": []
+    }
+  ],
+  "replay_restores_original_acceptance": true,
+  "final_counts": {
+    "inventory": 18,
+    "transactions": 24,
+    "quotes": 100,
+    "quote_requests": 100,
+    "runs": 1,
+    "requests": 5,
+    "quotations": 5,
+    "orders": 4,
+    "order_lines": 4,
+    "approvals": 1,
+    "fulfillment_events": 32,
+    "action_receipts": 111
+  },
+  "actual_helper_names": [
+    "create_transaction",
+    "generate_financial_report",
+    "get_all_inventory",
+    "get_cash_balance",
+    "get_stock_level",
+    "get_supplier_delivery_date",
+    "search_quote_history"
+  ],
+  "actual_agent_ids": [
+    "orchestrator",
+    "inventory_supply",
+    "quotation",
+    "sales_finance",
+    "communication"
+  ],
+  "final_financial": {
+    "as_of": "2025-04-05T23:59:59.999999",
+    "currency": "SIMULATED_DOLLAR",
+    "cash_balance": "45078.69",
+    "encumbered_cash": "0.00",
+    "spendable_cash": "45078.69",
+    "inventory_value": "4926.70",
+    "total_assets": "50005.39",
+    "ledger_version": 24,
+    "completed_orders": 4,
+    "partial_orders": 0
+  },
+  "checks": [
+    "five_real_ToolCallingAgent_instances",
+    "orchestrator_delegates_to_four_real_specialists",
+    "text_input_output_and_typed_observations",
+    "all_seven_actual_helpers_observed",
+    "separate_supervised_approval_and_acceptance",
+    "three_distinct_cash_changing_sales_plus_dated_supply_sale",
+    "legitimate_unfulfilled_request",
+    "safe_customer_projection",
+    "exact_replay_without_duplicate_ledger_rows"
+  ]
+}

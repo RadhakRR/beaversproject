@@ -1,0 +1,255 @@
+{
+  "policy": {
+    "version": "EVALUATION-DECISIONS-V1",
+    "authority": "Scripted simulation authorized by the evaluation invocation; not a real human or assessor approval",
+    "acceptance": "Accept complete, executable, all-or-nothing quoted requests only",
+    "approvals": "Approve each required scope only for the exact executable full plan after service validation",
+    "supply": "Explicitly advance due events before every valid request; finally advance all remaining accepted commitments",
+    "partial_scope": "Never consent to partial fulfillment",
+    "clarification": "Record unresolved products, attributes, units or quantities; never invent customer replies",
+    "retries": "One exact retry after a typed workflow failure that may follow a committed business action",
+    "pricing": "Existing PRICING-V1-PROPOSED, unchanged"
+  },
+  "decisions": [
+    {
+      "source_row": 1,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-01",
+      "action_id": "BEFORE-01",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 16,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-01",
+      "action_id": "BEFORE-16",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 16,
+      "kind": "SCRIPTED_FULL_ACCEPTANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "action_id": "ACCEPT-16",
+      "quote_id": "QUO-64becdd3de1343f39af54538c989ca0c",
+      "quote_revision": 1,
+      "quote_hash": "703459c66fb4b9bad6e06e2de449e39a797e9c1e9f922a55e53b5b6aedb910c4",
+      "plan_hash": "7d5b92a75a0da777906adf783c8be24b18e13f67cc362473d3b3a1a512b57afd"
+    },
+    {
+      "source_row": 17,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-02",
+      "action_id": "BEFORE-17",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 17,
+      "kind": "SCRIPTED_FULL_ACCEPTANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "action_id": "ACCEPT-17",
+      "quote_id": "QUO-9a36190561724443854943a42e63a3c9",
+      "quote_revision": 1,
+      "quote_hash": "e0fd658276bd781408f92fc270464665d1a288fb8023cb905d60b91b42b9dccb",
+      "plan_hash": "920e00cdc3a3c881fedc3249f5444b6a3e7f2c652fd6ccca3b750c76a74672a2"
+    },
+    {
+      "source_row": 2,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-03",
+      "action_id": "BEFORE-02",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 18,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-03",
+      "action_id": "BEFORE-18",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 18,
+      "kind": "SCRIPTED_FULL_ACCEPTANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "action_id": "ACCEPT-18",
+      "quote_id": "QUO-656e12e5e316457898d2f8b9022e8715",
+      "quote_revision": 1,
+      "quote_hash": "637cde275781f4434b73d923784d024bbfee0249fa682ac1ec907fe83b777a09",
+      "plan_hash": "e9e9aad746c0b540614f54970c15608a2ec1396855a8c99005f5dc4d99ef29c0"
+    },
+    {
+      "source_row": 3,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-04",
+      "action_id": "BEFORE-03",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 19,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-04",
+      "action_id": "BEFORE-19",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 19,
+      "kind": "SCRIPTED_APPROVAL",
+      "actor": "evaluation-scripted-manager",
+      "action_id": "APP-19-PURCHASE",
+      "scope": "PURCHASE",
+      "plan_hash": "fe74e13af513c2e12cb7dd5d9695ee47e70a553d9b33493d8a8bc14c09727469",
+      "approval_id": "APR-84a55300aaef4e82b34196a138a6bdf1"
+    },
+    {
+      "source_row": 19,
+      "kind": "SCRIPTED_FULL_ACCEPTANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "action_id": "ACCEPT-19",
+      "quote_id": "QUO-ea53343f61d943fa885a9a1f0fb275dc",
+      "quote_revision": 1,
+      "quote_hash": "c0ccee8bd4079924d9a6146d16656bf4af2af9847a1543f7b34ccc92bc825a02",
+      "plan_hash": "fe74e13af513c2e12cb7dd5d9695ee47e70a553d9b33493d8a8bc14c09727469"
+    },
+    {
+      "source_row": 4,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-05",
+      "action_id": "BEFORE-04",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 5,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-05",
+      "action_id": "BEFORE-05",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 20,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-05",
+      "action_id": "BEFORE-20",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 20,
+      "kind": "SCRIPTED_APPROVAL",
+      "actor": "evaluation-scripted-manager",
+      "action_id": "APP-20-PURCHASE",
+      "scope": "PURCHASE",
+      "plan_hash": "ea4b849336820891e5b8322994725a61f01e6794be8395a88d1ded81417f3a55",
+      "approval_id": "APR-1872ca27a1ce4edbbe345991ba09ace8"
+    },
+    {
+      "source_row": 20,
+      "kind": "SCRIPTED_FULL_ACCEPTANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "action_id": "ACCEPT-20",
+      "quote_id": "QUO-fb6c9b1ce30d4f3387ee8ff5099cc623",
+      "quote_revision": 1,
+      "quote_hash": "e723a3e08ec25e3bfcc46ce55428d731a9a3a4908cff226a4f87b0e4f897939a",
+      "plan_hash": "ea4b849336820891e5b8322994725a61f01e6794be8395a88d1ded81417f3a55"
+    },
+    {
+      "source_row": 6,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-06",
+      "action_id": "BEFORE-06",
+      "settled_order_ids": [
+        "ORD-ea151ce487f14a8f9a21b48a673f753c"
+      ]
+    },
+    {
+      "source_row": 7,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-07",
+      "action_id": "BEFORE-07",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 8,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-07",
+      "action_id": "BEFORE-08",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 9,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-07",
+      "action_id": "BEFORE-09",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 11,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-16",
+      "action_id": "BEFORE-11",
+      "settled_order_ids": [
+        "ORD-acb61cdaf5574abfb5370c62249df695"
+      ]
+    },
+    {
+      "source_row": 10,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-17",
+      "action_id": "BEFORE-10",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 12,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-17",
+      "action_id": "BEFORE-12",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 13,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-18",
+      "action_id": "BEFORE-13",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 14,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-19",
+      "action_id": "BEFORE-14",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": 15,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-20",
+      "action_id": "BEFORE-15",
+      "settled_order_ids": []
+    },
+    {
+      "source_row": null,
+      "kind": "SCRIPTED_ADVANCE",
+      "actor": "evaluation-scripted-sales-and-receipt",
+      "business_date": "2025-04-20",
+      "action_id": "FINAL-ADVANCE",
+      "settled_order_ids": []
+    }
+  ]
+}
